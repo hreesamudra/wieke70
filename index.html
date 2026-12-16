@@ -347,6 +347,37 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
 .lang button[aria-pressed="true"]{color:var(--wine-deep)}
 .date-card .day{color:var(--ink)}
 
+/* ---------- story ---------- */
+.story .h2 i{white-space:nowrap}
+.story{background:var(--ivory)}
+.chap{margin-top:72px}
+.chap .no{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--wine);display:flex;align-items:center;justify-content:center;gap:12px}
+.chap .no:before,.chap .no:after{content:"";width:28px;height:1px;background:rgba(110,29,43,.4)}
+.chap h3{font-family:var(--serif);font-weight:400;font-size:clamp(32px,8.6vw,40px);line-height:1.05;margin-top:6px;color:var(--ink)}
+.chap p{font-family:var(--serif);font-size:19px;line-height:1.5;color:var(--ink-soft);max-width:400px;margin:12px auto 0}
+.col{position:relative;margin-top:30px}
+.pol{background:#fffdf8;padding:8px 8px 0;box-shadow:0 22px 34px -18px rgba(45,22,12,.5),0 0 0 1px rgba(60,30,15,.06)}
+.pol .im{aspect-ratio:var(--ar);overflow:hidden;background:#eee}
+.pol img{width:100%;height:100%;object-fit:cover}
+.pol figcaption{font-family:var(--serif);font-style:italic;font-size:15px;line-height:1.2;color:var(--ink-soft);padding:9px 4px 11px;text-align:center}
+.pol.solo{position:relative;width:72%;margin:0 auto}
+.pol.solo.tall{width:62%}
+.r-2{transform:rotate(-2deg)} .r2{transform:rotate(2deg)}
+.col.fam,.col.adv,.col.cel{width:100%}
+.col.fam{aspect-ratio:1/1.5}
+.fam .a{position:absolute;left:2%;top:0;width:62%;transform:rotate(-3deg);z-index:1}
+.fam .b{position:absolute;right:0;top:31%;width:46%;transform:rotate(4deg);z-index:2}
+.fam .c{position:absolute;left:5%;top:63%;width:44%;transform:rotate(-4deg);z-index:3}
+.col.adv{aspect-ratio:1/1.47}
+.adv .a{position:absolute;left:0;top:0;width:80%;transform:rotate(-2deg);z-index:1}
+.adv .a figcaption{text-align:left;padding-left:8px}
+.adv .b{position:absolute;right:0;top:44%;width:48%;transform:rotate(3deg);z-index:2}
+.adv .c{position:absolute;left:3%;top:50%;width:46%;transform:rotate(-3deg);z-index:3}
+.col.cel{aspect-ratio:1/1.62}
+.cel .a{position:absolute;left:0;top:0;width:50%;transform:rotate(-3deg);z-index:1}
+.cel .b{position:absolute;right:0;top:3%;width:46%;transform:rotate(3deg);z-index:2}
+.cel .c{position:absolute;left:25%;top:52%;width:50%;transform:rotate(-1.5deg);z-index:3}
+
 </style>
 </head>
 <body class="locked">
@@ -428,19 +459,47 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
       </div>
     </section>
 
-    <!-- GALLERY -->
-    <section class="gallery center grain">
+    <!-- STORY -->
+    <section class="story center grain">
       <div class="wrap">
-        <div class="eyebrow rv" data-t="galEyebrow">Through the years</div>
-        <h2 class="h2 rv d1" data-t="galTitle">A few of my <i>favourite moments</i></h2>
-        <div class="gal rv d2" id="gal">
-          <figure><div class="im"><img src="assets/g1.jpg" alt="Wieke cycling in the mountains" loading="lazy"></div><figcaption data-t="c1">Always up for an adventure</figcaption></figure>
-          <figure><div class="im"><img src="assets/g3.jpg" alt="Wieke at dinner" loading="lazy"></div><figcaption data-t="c2">Evenings worth dressing up for</figcaption></figure>
-          <figure><div class="im"><img src="assets/g2.jpg" alt="Wieke blowing out a birthday candle" loading="lazy" style="object-position:50% 40%"></div><figcaption data-t="c3">One more candle every year</figcaption></figure>
-          <figure><div class="im"><img src="assets/g4.jpg" alt="Wieke raising a glass" loading="lazy" style="object-position:50% 25%"></div><figcaption data-t="c4">And always a glass raised</figcaption></figure>
+        <div class="eyebrow rv" data-t="stEyebrow">My story</div>
+        <h2 class="h2 rv d1" data-t="stTitle">Me, and the road <i>so far</i></h2>
+        <div class="chap rv">
+          <div class="no">I</div>
+          <h3 data-t="ch1"></h3>
+          <p data-t="ch1p"></p>
+          <div class="col "><figure class="pol solo r-2" style="--ar:3/4"><div class="im"><img src="assets/s1-young.jpg" alt="Wieke when she was young" style="object-position:50% 20%"></div><figcaption data-t="k1"></figcaption></figure></div>
         </div>
-        <div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
-        <div class="gal-hint" data-t="swipe">Swipe</div>
+        <div class="chap rv">
+          <div class="no">II</div>
+          <h3 data-t="ch2"></h3>
+          <p data-t="ch2p"></p>
+          <div class="col "><figure class="pol solo r2" style="--ar:4/5"><div class="im"><img src="assets/s2-love.jpg" alt="Wieke with her husband in Leinsweiler" style="object-position:50% 60%"></div><figcaption data-t="k2"></figcaption></figure></div>
+        </div>
+        <div class="chap rv">
+          <div class="no">III</div>
+          <h3 data-t="ch3"></h3>
+          <p data-t="ch3p"></p>
+          <div class="col fam"><figure class="pol a" style="--ar:3/4"><div class="im"><img src="assets/s3-family.jpg" alt="Wieke with her husband and sons" style="object-position:50% 45%"></div><figcaption data-t="k3"></figcaption></figure><figure class="pol b" style="--ar:3/4"><div class="im"><img src="assets/s3-son.jpg" alt="Wieke with her son" style="object-position:40% 80%"></div><figcaption data-t="k4"></figcaption></figure><figure class="pol c" style="--ar:1/1"><div class="im"><img src="assets/s3-masks.jpg" alt="Wieke with her son and daughter-in-law" style="object-position:50% 35%"></div><figcaption data-t="k5"></figcaption></figure></div>
+        </div>
+        <div class="chap rv">
+          <div class="no">IV</div>
+          <h3 data-t="ch4"></h3>
+          <p data-t="ch4p"></p>
+          <div class="col "><figure class="pol solo r-2 tall" style="--ar:9/14"><div class="im"><img src="assets/s4-grand.jpg" alt="Collage of Wieke and her grandchildren" style="object-position:50% 50%"></div><figcaption data-t="k6"></figcaption></figure></div>
+        </div>
+        <div class="chap rv">
+          <div class="no">V</div>
+          <h3 data-t="ch5"></h3>
+          <p data-t="ch5p"></p>
+          <div class="col adv"><figure class="pol a" style="--ar:4/3"><div class="im"><img src="assets/s5-moto.jpg" alt="Wieke on a motorbike" style="object-position:50% 50%"></div><figcaption data-t="k7"></figcaption></figure><figure class="pol b" style="--ar:3/4"><div class="im"><img src="assets/s5-venice.jpg" alt="Wieke on a gondola in Venice" style="object-position:50% 60%"></div><figcaption data-t="k8"></figcaption></figure><figure class="pol c" style="--ar:3/4"><div class="im"><img src="assets/g1.jpg" alt="Wieke cycling in the mountains" style="object-position:50% 50%"></div><figcaption data-t="k9"></figcaption></figure></div>
+        </div>
+        <div class="chap rv">
+          <div class="no">VI</div>
+          <h3 data-t="ch6"></h3>
+          <p data-t="ch6p"></p>
+          <div class="col cel"><figure class="pol a" style="--ar:3/4"><div class="im"><img src="assets/g3.jpg" alt="Wieke at dinner" style="object-position:50% 40%"></div><figcaption data-t="k10"></figcaption></figure><figure class="pol b" style="--ar:3/4"><div class="im"><img src="assets/g2.jpg" alt="Wieke blowing out a birthday candle" style="object-position:50% 45%"></div><figcaption data-t="k11"></figcaption></figure><figure class="pol c" style="--ar:3/4"><div class="im"><img src="assets/g4.jpg" alt="Wieke raising a glass" style="object-position:50% 25%"></div><figcaption data-t="k12"></figcaption></figure></div>
+        </div>
       </div>
     </section>
 
@@ -591,7 +650,7 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
     <!-- CLOSING -->
     <section class="closing center grain">
       <div class="wrap">
-        <div class="mini rv"><img src="assets/wieke-sm.jpg" alt="Wieke Schmitt" loading="lazy"></div>
+        <div class="mini rv"><img src="assets/wieke-sm.jpg" alt="Wieke Schmitt"></div>
         <h2 class="ty foil rv d1" data-t="ty">Thank you</h2>
         <p class="msg rv d2" data-t="tyMsg">for every laugh, every dinner and every year you’ve been part of my life. I can’t wait to see you on the ninth, and to celebrate seventy with the people who made it so wonderful.</p>
         <div class="sig2 foil rv">Wieke</div>
@@ -639,6 +698,15 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
   /* ---------- i18n ---------- */
   var T = {
     en:{
+      stEyebrow:"My story", stTitle:"Me, and the road <i>so far</i>",
+      ch1:"Where it began", ch1p:"Long before most of you knew me. I still miss that hair.",
+      ch2:"Love", ch2p:"My husband, and my partner in everything.",
+      ch3:"Family", ch3p:"My husband, my boys and me. And the family keeps growing, which is my favourite part.",
+      ch4:"Grandchildren", ch4p:"Then the grandchildren came along, and somehow my heart got even bigger.",
+      ch5:"Adventures", ch5p:"Motorbikes, mountains, a gondola in Venice. I’ve never been very good at sitting still.",
+      ch6:"Still celebrating", ch6p:"Good dinners, a nice glass of something, and one more candle every year. This year, I’d love you there for it.",
+      k1:"Me, once upon a time", k2:"Leinsweiler, autumn 2018", k3:"The four of us", k4:"Still my baby", k5:"Face mask night",
+      k6:"My grandchildren", k7:"Yes, that’s me", k8:"Venice", k9:"Up in the mountains", k10:"Dressed for dinner", k11:"Make a wish", k12:"Cheers",
       coverEyebrow:"With love, from", dear:"Dear", dearDefault:"friends &amp; family",
       coverLine:"I’m turning seventy, and I’d love to celebrate it with you.", open:"Open the invitation",
       sideDate:"Saturday · 09 · 01 · 2027", sideLine:"Will you be my guest?",
@@ -679,6 +747,15 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
       icsB:"Apple / Outlook / other", icsS:"Download the calendar file with reminders", close:"Close"
     },
     id:{
+      stEyebrow:"Kisahku", stTitle:"Aku dan <i>perjalanan hidupku</i>",
+      ch1:"Awal mula", ch1p:"Jauh sebelum kebanyakan dari kalian mengenalku. Rambut itu masih kurindukan sampai sekarang.",
+      ch2:"Cinta", ch2p:"Suamiku, teman hidupku dalam segala hal.",
+      ch3:"Keluarga", ch3p:"Suamiku, anak-anakku, dan aku. Keluarga ini terus bertambah, dan itu bagian yang paling kusuka.",
+      ch4:"Cucu-cucu", ch4p:"Lalu cucu-cucu hadir, dan entah bagaimana hatiku jadi makin luas.",
+      ch5:"Petualangan", ch5p:"Motor besar, pegunungan, gondola di Venesia. Aku memang tidak pernah bisa diam.",
+      ch6:"Masih terus merayakan", ch6p:"Makan malam enak, segelas minuman istimewa, dan satu lilin lagi setiap tahun. Tahun ini, aku ingin kalian ikut merayakannya.",
+      k1:"Aku, dulu kala", k2:"Leinsweiler, musim gugur 2018", k3:"Kami berempat", k4:"Tetap bayiku", k5:"Malam maskeran",
+      k6:"Cucu-cucuku", k7:"Ya, itu aku", k8:"Venesia", k9:"Di atas pegunungan", k10:"Makan malam cantik", k11:"Ucapkan permohonan", k12:"Bersulang",
       coverEyebrow:"Dengan cinta, dari", dear:"Untuk", dearDefault:"keluarga &amp; sahabat tersayang",
       coverLine:"Aku genap tujuh puluh tahun, dan ingin sekali merayakannya bersama kalian.", open:"Buka undangan",
       sideDate:"Sabtu · 09 · 01 · 2027", sideLine:"Maukah kalian jadi tamuku?",
@@ -792,14 +869,6 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
   /* ---------- Reveal ---------- */
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}})},{threshold:.12});
   document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
-
-  /* ---------- Gallery dots ---------- */
-  var gal=$("gal"), dots=$("dots").children;
-  gal.addEventListener("scroll",function(){
-    var figs=gal.children, mid=gal.scrollLeft+gal.clientWidth/2, best=0, bd=1e9;
-    for(var i=0;i<figs.length;i++){var c=figs[i].offsetLeft+figs[i].offsetWidth/2, d=Math.abs(c-mid); if(d<bd){bd=d;best=i;}}
-    for(var j=0;j<dots.length;j++) dots[j].classList.toggle("on",j===best);
-  },{passive:true});
 
   /* ---------- Countdown ---------- */
   function pad(n){return (n<10?"0":"")+n}
