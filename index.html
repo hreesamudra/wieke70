@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Wieke Schmitt · Seventy</title>
-<meta name="description" content="You are invited to celebrate Wieke Schmitt's 70th birthday. Saturday, 9 January 2027, 11.30 WIB, Lobby Lounge, Sheraton Grand Jakarta Gandaria City.">
-<meta property="og:title" content="Wieke Schmitt · Seventy Years of Grace">
-<meta property="og:description" content="Saturday, 9 January 2027 · 11.30 WIB · Lobby Lounge, Sheraton Grand Jakarta Gandaria City">
+<meta name="description" content="Will you be my guest? Wieke Schmitt turns seventy. Saturday, 9 January 2027, 11.30 to 15.00 WIB, Lobby Lounge, Sheraton Grand Jakarta Gandaria City.">
+<meta property="og:title" content="Wieke Schmitt · Will you be my guest?">
+<meta property="og:description" content="Saturday, 9 January 2027 · 11.30 – 15.00 WIB · Lobby Lounge, Sheraton Grand Jakarta Gandaria City">
 <meta property="og:image" content="assets/wieke-sm.jpg">
 <meta name="theme-color" content="#2a1a12">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a1a12'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='30' fill='%23d9b77a'%3E70%3C/text%3E%3C/svg%3E">
@@ -242,25 +242,110 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
 .orn.tl{top:18px;left:18px}.orn.br{bottom:18px;right:18px;transform:rotate(180deg)}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* ---------- v3 additions ---------- */
+.lang{position:fixed;top:14px;right:14px;z-index:80;display:flex;padding:3px;border-radius:999px;background:rgba(34,21,14,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(216,183,122,.35)}
+.lang button{font-size:11px;letter-spacing:.18em;padding:7px 12px;border-radius:999px;color:var(--champagne);transition:background .3s,color .3s}
+.lang button[aria-pressed="true"]{background:var(--foil);background-size:200% 100%;color:var(--espresso)}
+@media (min-width:1024px){.lang{right:24px;top:20px}}
+.cover-line{font-family:var(--serif);font-style:italic;font-size:21px;line-height:1.4;color:var(--champagne);margin:0 auto 26px;max-width:300px}
+.hero-ask{font-family:var(--serif);font-weight:400;font-size:clamp(46px,13vw,64px);line-height:1;color:var(--cocoa);margin-top:12px}
+.hero-ask i{font-style:italic}
+.hero-by{margin-top:40px}
+.hero-by .nm{font-family:var(--serif);font-size:clamp(24px,6.6vw,30px);letter-spacing:.34em;text-indent:.34em;text-transform:uppercase;color:var(--mocha)}
+.hero-by .sub{font-family:var(--serif);font-style:italic;font-size:21px;color:var(--gold-deep);margin-top:6px}
+
+/* letter */
+.letter{background:var(--espresso);color:var(--champagne)}
+.paper{position:relative;background:linear-gradient(180deg,#fbf6ec,#f3e8d6);color:var(--ink);padding:44px 28px 40px;text-align:left;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+.paper:before{content:"";position:absolute;inset:8px;border:1px solid rgba(184,144,79,.35);pointer-events:none}
+.paper .salut{font-family:var(--serif);font-style:italic;font-size:26px;color:var(--mocha)}
+.paper p{font-family:var(--serif);font-size:20px;line-height:1.55;margin-top:16px;color:var(--ink)}
+.paper p.ask{font-style:italic;color:var(--cocoa);font-size:22px}
+.paper .sign{margin-top:28px}
+.paper .sign small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--ink-soft)}
+.paper .sign b{display:block;font-family:var(--serif);font-style:italic;font-weight:500;font-size:52px;line-height:1;margin-top:6px;background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wax{position:absolute;top:-26px;right:24px;width:58px;height:58px;border-radius:50%;background:var(--foil);background-size:200% 200%;display:grid;place-items:center;font-family:var(--serif);font-style:italic;font-size:22px;color:var(--espresso);box-shadow:0 8px 18px -6px rgba(0,0,0,.5),inset 0 0 0 3px rgba(255,255,255,.18)}
+
+/* gallery */
+.gallery{background:var(--ivory)}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:34px -28px 0;padding:0 28px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:0 0 74%;scroll-snap-align:center;position:relative}
+.gal figure .im{aspect-ratio:4/5;overflow:hidden;border-radius:999px 999px 6px 6px;box-shadow:0 24px 44px -28px rgba(58,37,25,.6)}
+.gal figure:nth-child(even) .im{border-radius:6px}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--mocha);text-align:center;margin-top:14px}
+.gal-hint{margin-top:14px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--latte)}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:10px}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--sand);transition:background .3s,transform .3s}
+.dots i.on{background:var(--gold-deep);transform:scale(1.3)}
+
+/* punctual note */
+.ontime{margin-top:30px;padding:18px 18px;border:1px dashed rgba(184,144,79,.6);background:rgba(255,255,255,.4);text-align:left;display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start}
+.ontime svg{width:22px;height:22px;color:var(--gold-deep);margin-top:2px}
+.ontime p{font-size:14.5px;color:var(--ink);line-height:1.6}
+.ontime b{font-weight:500}
+.route{margin-top:26px;text-align:left}
+.route h4{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--mocha);font-weight:400}
+.route ol{list-style:none;margin-top:12px;position:relative;padding-left:22px}
+.route ol:before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1px;background:rgba(184,144,79,.6)}
+.route li{position:relative;font-size:14.5px;color:var(--ink-soft);padding:4px 0}
+.route li:before{content:"";position:absolute;left:-21px;top:12px;width:9px;height:9px;border-radius:50%;background:var(--ivory);border:1px solid var(--gold)}
+.route li b{color:var(--ink);font-weight:500}
+.route .tip{margin-top:10px;font-size:13px;color:var(--ink-soft);font-style:italic}
+
+/* gift exchange */
+.gift{background:linear-gradient(180deg,#f3e8d6,var(--cream))}
+.gift .box{width:84px;height:84px;margin:0 auto 22px;color:var(--gold-deep)}
+.gift .h2{color:var(--cocoa)}
+.gift .lead{margin-top:16px;color:var(--ink)}
+.gift .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}
+.gift .steps div{padding:18px 8px;border:1px solid rgba(184,144,79,.4);background:rgba(255,255,255,.45)}
+.gift .steps b{display:block;font-family:var(--serif);font-style:italic;font-size:30px;color:var(--gold-deep);line-height:1}
+.gift .steps span{display:block;margin-top:8px;font-size:12.5px;line-height:1.45;color:var(--ink-soft)}
+
+/* closing */
+.closing{background:radial-gradient(90% 60% at 50% 0%,#4a2f20 0%,var(--espresso) 70%);color:var(--champagne);padding-top:110px;padding-bottom:70px}
+.closing .mini{width:170px;aspect-ratio:3/4;margin:0 auto 30px;border-radius:999px 999px 6px 6px;overflow:hidden;box-shadow:0 0 0 1px rgba(216,183,122,.6),0 0 0 8px var(--espresso),0 0 0 9px rgba(216,183,122,.3)}
+.closing .mini img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.closing .ty{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(60px,17vw,84px);line-height:.95}
+.closing .msg{font-family:var(--serif);font-size:21px;line-height:1.55;color:var(--ivory);margin-top:22px}
+.closing .sig2{font-family:var(--serif);font-style:italic;font-size:44px;margin-top:22px}
+.recap{margin-top:40px;border-top:1px solid rgba(216,183,122,.3);border-bottom:1px solid rgba(216,183,122,.3);display:grid;grid-template-columns:1fr 1fr 1fr}
+.recap div{padding:18px 6px}
+.recap div+div{border-left:1px solid rgba(216,183,122,.2)}
+.recap small{display:block;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--latte)}
+.recap b{display:block;font-family:var(--serif);font-weight:500;font-size:19px;color:var(--ivory);margin-top:6px;line-height:1.2}
+.closing .actions{margin-top:30px}
+.closing .btn-line{color:var(--champagne)}
+.closing .fin{margin-top:46px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--latte)}
+.closing .fin b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:22px;letter-spacing:0;text-transform:none;display:block;margin-bottom:8px;color:var(--gold-hi)}
+
 </style>
 </head>
 <body class="locked">
+
+<div class="lang" role="group" aria-label="Language">
+  <button type="button" data-lang="en" aria-pressed="true">EN</button>
+  <button type="button" data-lang="id" aria-pressed="false">ID</button>
+</div>
 
 <!-- COVER -->
 <div id="cover" class="grain" role="dialog" aria-label="Invitation cover">
   <div class="cover-frame"></div>
   <div class="cover-inner">
     <div class="cover-photo"><img src="assets/wieke-sm.jpg" alt="Wieke Schmitt"></div>
-    <div class="eyebrow" style="color:var(--gold-hi)">The 70th Birthday of</div>
+    <div class="eyebrow" style="color:var(--gold-hi)" data-t="coverEyebrow">A little note from</div>
     <h1 class="cover-name foil">Wieke <i>Schmitt</i></h1>
-    <div class="cover-sub">Seventy years of grace</div>
     <div class="dear">
-      <div class="eyebrow">Dear</div>
-      <div class="dear-name" id="dearName">Our Beloved Guest</div>
+      <div class="eyebrow" data-t="dear">Dear</div>
+      <div class="dear-name" id="dearName" data-t="dearDefault">my dear friend</div>
     </div>
+    <p class="cover-line" data-t="coverLine">I’m turning seventy, and I would love to have you there.</p>
     <button class="btn btn-gold" id="openBtn">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>
-      Open Invitation
+      <span data-t="open">Open my invitation</span>
     </button>
   </div>
 </div>
@@ -271,9 +356,9 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
   <aside class="side" aria-hidden="true">
     <img src="assets/wieke.jpg" alt="">
     <div class="side-cap">
-      <div class="eyebrow">Saturday · 09 · 01 · 2027</div>
+      <div class="eyebrow" data-t="sideDate">Saturday · 09 · 01 · 2027</div>
       <h2 class="foil">Wieke<i>Seventy</i></h2>
-      <p>Seventy years of grace, and we are celebrating every one of them.</p>
+      <p data-t="sideLine">Will you be my guest?</p>
     </div>
   </aside>
 
@@ -281,60 +366,79 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
     <!-- HERO -->
     <section class="hero center grain" id="top">
       <div class="wrap">
-        <div class="eyebrow rv">You are invited to celebrate</div>
-        <div class="arch rv d1">
+        <div class="eyebrow rv" data-t="heroEyebrow">Seventy years, one afternoon</div>
+        <h1 class="hero-ask rv d1" data-t="heroAsk">Will you be <i>my guest?</i></h1>
+        <div class="arch rv d2" style="margin-top:38px">
           <div class="ring2"></div><div class="ring"></div>
           <div class="ph"><img src="assets/wieke.jpg" alt="Wieke Schmitt"></div>
-          <div class="seal" aria-label="70 years of grace">
+          <div class="seal" aria-label="70">
             <div class="disc"></div>
             <svg class="txt" viewBox="0 0 100 100" aria-hidden="true">
               <defs><path id="circ" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs>
-              <text font-family="Jost, sans-serif" font-size="7.6" fill="#2a1a12"><textPath href="#circ" textLength="228" lengthAdjust="spacing">YEARS OF GRACE ✦ YEARS OF GRACE ✦</textPath></text>
+              <text font-family="Jost, sans-serif" font-size="7.6" fill="#2a1a12"><textPath href="#circ" textLength="228" lengthAdjust="spacing">WIEKE SCHMITT ✦ SEVENTY ✦</textPath></text>
             </svg>
             <div class="num">70</div>
           </div>
         </div>
-        <h1 class="hero-name rv d2"><span class="first">Wieke</span><span class="last">Schmitt</span></h1>
-        <div class="hero-tag rv d3">
-          <div class="seventy" style="color:var(--gold-deep)">turns seventy</div>
-          <div class="hero-date">09 · 01 · 2027</div>
+        <div class="hero-by rv d3">
+          <div class="nm">Wieke Schmitt</div>
+          <div class="sub" data-t="heroSub">is turning seventy · 09 · 01 · 2027</div>
         </div>
         <div class="scroll-cue"></div>
       </div>
     </section>
 
-    <!-- WORDS -->
-    <section class="words dark center grain">
-      <div class="big70" aria-hidden="true">70</div>
+    <!-- LETTER -->
+    <section class="letter dark grain">
       <div class="wrap">
-        <div class="eyebrow rv" style="color:var(--gold-hi)">A celebration of a life well lived</div>
-        <div class="rule rv"><svg viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="currentColor"/></svg></div>
-        <p class="quote rv">“Seventy years of laughter, love, and impeccable taste. Come raise a glass with us.”</p>
-        <p class="body rv">With great joy, we invite you to an afternoon of good company, good food and a few long-overdue toasts in honour of Wieke. Your presence would mean the world to her.</p>
-        <div class="eyebrow by rv">With love, the family</div>
+        <div class="eyebrow rv center" style="color:var(--gold-hi);margin-bottom:40px" data-t="letterEyebrow">A letter from me to you</div>
+        <div class="paper rv d1">
+          <div class="wax">W</div>
+          <div class="salut" id="salut" data-t="salut">Dear you,</div>
+          <p data-t="l1">Seventy years. I honestly don’t know where the time went, but I know exactly who made it beautiful. You are one of them.</p>
+          <p data-t="l2">For this birthday I only wish for one thing: the people I love, together in one room, good food, a few toasts and a lot of laughter.</p>
+          <p class="ask" data-t="l3">So I would like to ask you, very sweetly: will you be my guest?</p>
+          <div class="sign"><small data-t="withLove">With all my love</small><b>Wieke</b></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery center grain">
+      <div class="wrap">
+        <div class="eyebrow rv" data-t="galEyebrow">Through the years</div>
+        <h2 class="h2 rv d1" data-t="galTitle">A few of my <i>favourite moments</i></h2>
+        <div class="gal rv d2" id="gal">
+          <figure><div class="im"><img src="assets/g1.jpg" alt="Wieke cycling in the mountains" loading="lazy"></div><figcaption data-t="c1">Always up for an adventure</figcaption></figure>
+          <figure><div class="im"><img src="assets/g3.jpg" alt="Wieke at dinner" loading="lazy"></div><figcaption data-t="c2">Evenings worth dressing up for</figcaption></figure>
+          <figure><div class="im"><img src="assets/g2.jpg" alt="Wieke blowing out a birthday candle" loading="lazy" style="object-position:50% 40%"></div><figcaption data-t="c3">One more candle every year</figcaption></figure>
+          <figure><div class="im"><img src="assets/g4.jpg" alt="Wieke raising a glass" loading="lazy" style="object-position:50% 25%"></div><figcaption data-t="c4">And always a glass raised</figcaption></figure>
+        </div>
+        <div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+        <div class="gal-hint" data-t="swipe">Swipe</div>
       </div>
     </section>
 
     <!-- DETAILS -->
     <section class="details light center grain" id="details">
       <div class="wrap">
-        <div class="eyebrow rv">Save the date</div>
-        <h2 class="h2 rv d1">The <i>Celebration</i></h2>
+        <div class="eyebrow rv" data-t="detEyebrow">Where and when</div>
+        <h2 class="h2 rv d1" data-t="detTitle">Save the <i>date</i></h2>
 
         <button class="date-card rv d2" id="dateCard" aria-haspopup="dialog" aria-label="Saturday 9 January 2027. Tap to add to your calendar">
           <div class="date-row">
-            <div class="side-t">Saturday</div>
+            <div class="side-t" data-t="sat">Saturday</div>
             <div class="day">09</div>
             <div class="side-t">2027</div>
           </div>
-          <div class="date-month">January</div>
-          <div class="date-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"/></svg>Tap to add to your calendar</div>
+          <div class="date-month" data-t="jan">January</div>
+          <div class="date-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"/></svg><span data-t="tapCal">Tap to add to your calendar</span></div>
         </button>
 
         <div class="info">
           <div class="info-item rv">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></div>
-            <div><h3>11.30 WIB</h3><p>Lunch &amp; celebration. Please arrive a few minutes early so we can greet Wieke together.</p></div>
+            <div><h3>11.30 – 15.00 WIB</h3><p data-t="timeP">Lunch, a few little moments I’ve planned, and cake.</p></div>
           </div>
           <div class="info-item rv">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
@@ -342,37 +446,67 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
           </div>
         </div>
 
+        <div class="ontime rv">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5M9 2h6"/></svg>
+          <p data-t="ontime"><b>Please come on time.</b> We begin at 11.30 sharp and finish at 15.00, and I’d love for you to be there for every part of it.</p>
+        </div>
+
+        <div class="route rv">
+          <h4 data-t="routeH">Getting there by car</h4>
+          <ol>
+            <li data-t="r1">Take the <b>JORR toll road</b> and exit at <b>Pondok Pinang</b></li>
+            <li data-t="r2">Continue along <b>Jl. Metro Pondok Indah</b></li>
+            <li data-t="r3">Then <b>Jl. Sultan Iskandar Muda</b> to Gandaria City. The hotel is part of the complex</li>
+          </ol>
+          <p class="tip" data-t="routeTip">Saturday traffic around Gandaria can be heavy, so do check Google Maps before you leave.</p>
+        </div>
+
         <div class="actions rv">
           <a class="btn btn-dark" id="mapBtn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sheraton+Grand+Jakarta+Gandaria+City+Hotel">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-            Open in Google Maps
+            <span data-t="maps">Open in Google Maps</span>
           </a>
           <button class="btn btn-line" id="saveBtn" style="color:var(--mocha)">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3.5" y="5" width="17" height="15" rx="1.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
-            Save the date
+            <span data-t="save">Save the date</span>
           </button>
         </div>
       </div>
     </section>
 
-    <!-- COUNTDOWN -->
+    <!-- COUNTDOWN + DRESS -->
     <section class="cocoa center grain">
       <div class="wrap">
-        <div class="eyebrow rv" style="color:var(--gold-hi)">Counting down to</div>
-        <h2 class="h2 rv d1" style="color:var(--ivory)">Seventy <i class="foil">&amp; fabulous</i></h2>
-        <div class="count rv d2" id="count" aria-live="polite">
-          <div><b id="cd-d">00</b><span>Days</span></div>
-          <div><b id="cd-h">00</b><span>Hours</span></div>
-          <div><b id="cd-m">00</b><span>Mins</span></div>
-          <div><b id="cd-s">00</b><span>Secs</span></div>
+        <div class="eyebrow rv" style="color:var(--gold-hi)" data-t="cdEyebrow">Counting down with me</div>
+        <h2 class="h2 rv d1" style="color:var(--ivory)" data-t="cdTitle">Seventy <i class="foil">&amp; fabulous</i></h2>
+        <div class="count rv d2" id="count" aria-live="off">
+          <div><b id="cd-d">00</b><span data-t="days">Days</span></div>
+          <div><b id="cd-h">00</b><span data-t="hours">Hours</span></div>
+          <div><b id="cd-m">00</b><span data-t="mins">Mins</span></div>
+          <div><b id="cd-s">00</b><span data-t="secs">Secs</span></div>
         </div>
         <div class="dress rv">
-          <div class="eyebrow" style="color:var(--latte)">Dress code</div>
-          <div class="lead" style="color:var(--ivory);margin-top:8px">Black &amp; White</div>
+          <div class="eyebrow" style="color:var(--latte)" data-t="dressEyebrow">Dress code</div>
+          <div class="lead" style="color:var(--ivory);margin-top:8px" data-t="dressName">Black &amp; White</div>
           <div class="swatches" aria-hidden="true">
             <i style="background:#0e0b09"></i><i style="background:linear-gradient(90deg,#0e0b09 50%,#fbf8f2 50%)"></i><i style="background:#fbf8f2"></i>
           </div>
-          <p>Classic black, crisp white, or both together. Let the room glow gold around you.</p>
+          <p data-t="dressP">Classic black, crisp white, or both together. Leave the gold to the room.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GIFT EXCHANGE -->
+    <section class="gift center grain">
+      <div class="wrap">
+        <svg class="box rv" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="10" y="26" width="44" height="30" rx="1"/><rect x="7" y="18" width="50" height="9" rx="1"/><path d="M32 18v38"/><path d="M32 18c-4-9-15-10-15-3s11 3 15 3Zm0 0c4-9 15-10 15-3s-11 3-15 3Z"/></svg>
+        <div class="eyebrow rv" data-t="giftEyebrow">A little game</div>
+        <h2 class="h2 rv d1" data-t="giftTitle">No gifts for me, <i>please</i></h2>
+        <p class="lead rv d2" data-t="giftLead">Having you there is my present. Instead, let’s do a gift exchange: bring one wrapped gift, and everyone goes home with a surprise.</p>
+        <div class="steps rv">
+          <div><b>1</b><span data-t="s1">Bring one wrapped gift</span></div>
+          <div><b>2</b><span data-t="s2">Put it on the gift table</span></div>
+          <div><b>3</b><span data-t="s3">Go home with a surprise</span></div>
         </div>
       </div>
     </section>
@@ -380,63 +514,78 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
     <!-- RSVP -->
     <section class="rsvp ivory center grain" id="rsvp">
       <div class="wrap">
-        <div class="eyebrow rv">Kindly reply by 2 January 2027</div>
-        <h2 class="h2 rv d1">Will you <i>join us?</i></h2>
+        <div class="eyebrow rv" data-t="rsvpEyebrow">Kindly reply by 2 January 2027</div>
+        <h2 class="h2 rv d1" data-t="rsvpTitle">So, will you <i>come?</i></h2>
         <div class="rule rv"><svg viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="currentColor"/></svg></div>
 
         <form id="rsvpForm" novalidate>
           <div class="field" id="f-name">
-            <label for="name">Your name</label>
-            <input id="name" name="name" type="text" autocomplete="name" placeholder="Full name" maxlength="80" required>
-            <div class="err">Please write your name so we know who is coming.</div>
+            <label for="name" data-t="fName">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" data-tp="phName" placeholder="Full name" maxlength="80" required>
+            <div class="err" data-t="errName">Please write your name so I know who is coming.</div>
           </div>
           <div class="field">
-            <label for="phone">WhatsApp number</label>
+            <label for="phone" data-t="fPhone">WhatsApp number</label>
             <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xx xxxx xxxx" maxlength="20">
           </div>
           <div class="field" id="f-att">
-            <span class="legend" id="attLegend">Attendance</span>
+            <span class="legend" id="attLegend" data-t="fAtt">Your answer</span>
             <div class="choices" role="radiogroup" aria-labelledby="attLegend">
-              <label class="choice"><input type="radio" name="att" value="Hadir"><span><b>Joyfully attending</b><small>Count me in</small></span></label>
-              <label class="choice"><input type="radio" name="att" value="Tidak bisa hadir"><span><b>Regretfully declining</b><small>Celebrating from afar</small></span></label>
+              <label class="choice"><input type="radio" name="att" value="Hadir"><span><b data-t="yesB">Yes, I’ll be there</b><small data-t="yesS">Save me a seat</small></span></label>
+              <label class="choice"><input type="radio" name="att" value="Tidak bisa hadir"><span><b data-t="noB">Sadly, I can’t</b><small data-t="noS">Celebrating from afar</small></span></label>
             </div>
-            <div class="err">Please choose one.</div>
+            <div class="err" data-t="errAtt">Please choose one.</div>
           </div>
           <div class="field guests-wrap" id="guestsWrap">
             <span class="legend" id="gLegend">Number of guests, including you</span>
             <div class="stepper">
               <button type="button" id="minus" aria-label="Fewer guests">−</button>
-              <output id="guests" aria-live="polite">1<small>person</small></output>
+              <output id="guests" aria-live="polite">1</output>
               <button type="button" id="plus" aria-label="More guests">+</button>
             </div>
           </div>
           <div class="field guests-wrap" id="dietWrap">
-            <label for="diet">Dietary needs or allergies</label>
-            <input id="diet" name="diet" type="text" placeholder="e.g. vegetarian, no seafood (optional)" maxlength="120">
+            <label for="diet" data-t="fDiet">Dietary needs or allergies</label>
+            <input id="diet" name="diet" type="text" data-tp="phDiet" placeholder="e.g. vegetarian, no seafood (optional)" maxlength="120">
           </div>
           <div class="field">
-            <label for="wish">A wish for Wieke</label>
-            <textarea id="wish" name="wish" maxlength="600" placeholder="Write a birthday wish, a memory, or a few words of love…"></textarea>
+            <label for="wish" data-t="fWish">A wish for me</label>
+            <textarea id="wish" name="wish" maxlength="600" data-tp="phWish" placeholder="A birthday wish, a favourite memory of us, or a few kind words…"></textarea>
           </div>
-          <button class="btn btn-gold submit" type="submit" id="submitBtn">Send my RSVP</button>
-          <p class="note">Your reply goes straight to the family.</p>
+          <button class="btn btn-gold submit" type="submit" id="submitBtn" data-t="send">Send my reply</button>
+          <p class="note" id="note" data-t="note">Your reply comes straight to me.</p>
         </form>
 
         <div class="thanks" id="thanks" aria-live="polite">
-          <div class="eyebrow" style="color:var(--gold-deep)">RSVP received</div>
+          <div class="eyebrow" style="color:var(--gold-deep)" data-t="received">Reply received</div>
           <h2 class="h2" id="thanksTitle">Thank you</h2>
           <p class="lead muted" id="thanksMsg" style="margin-top:14px"></p>
           <div class="wish-echo" id="wishEcho" hidden></div>
           <div class="actions" id="thanksActions" style="margin-top:28px"></div>
-          <button class="again" id="againBtn" type="button">Edit or send another reply</button>
+          <button class="again" id="againBtn" type="button" data-t="again">Edit or send another reply</button>
         </div>
       </div>
     </section>
 
-    <footer class="grain">
-      <div class="sig foil">Wieke · 70</div>
-      <p>Jakarta · 09 January 2027</p>
-    </footer>
+    <!-- CLOSING -->
+    <section class="closing center grain">
+      <div class="wrap">
+        <div class="mini rv"><img src="assets/wieke-sm.jpg" alt="Wieke Schmitt" loading="lazy"></div>
+        <h2 class="ty foil rv d1" data-t="ty">Thank you</h2>
+        <p class="msg rv d2" data-t="tyMsg">for every laugh, every dinner and every year you’ve been part of my life. I can’t wait to see you on the ninth, and to celebrate seventy with the people who made it so wonderful.</p>
+        <div class="sig2 foil rv">Wieke</div>
+        <div class="recap rv">
+          <div><small data-t="rDate">Date</small><b data-t="rDateV">Sat, 9 Jan 2027</b></div>
+          <div><small data-t="rTime">Time</small><b>11.30 – 15.00</b></div>
+          <div><small data-t="rPlace">Place</small><b>Sheraton Gandaria</b></div>
+        </div>
+        <div class="actions rv">
+          <button class="btn btn-gold" type="button" id="saveBtn2"><span data-t="save">Save the date</span></button>
+          <a class="btn btn-line" href="#rsvp" id="toRsvp"><span data-t="toRsvp">Reply to my invitation</span></a>
+        </div>
+        <div class="fin"><b data-t="finB">See you soon</b>Jakarta · 09 · 01 · 2027</div>
+      </div>
+    </section>
   </main>
 </div>
 
@@ -444,48 +593,157 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
 <div class="sheet-bg" id="sheetBg"></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
   <div class="grab"></div>
-  <h4 id="sheetTitle">Save the date</h4>
-  <p class="sub">Saturday, 9 January 2027 · 11.30 WIB</p>
+  <h4 id="sheetTitle" data-t="save">Save the date</h4>
+  <p class="sub" data-t="sheetSub">Saturday, 9 January 2027 · 11.30 – 15.00 WIB</p>
   <a class="cal-opt" id="gcal" target="_blank" rel="noopener">
     <span class="ci"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2.5" fill="#fff" stroke="#4285F4" stroke-width="1.5"/><path d="M3 9h18" stroke="#4285F4" stroke-width="1.5"/><text x="12" y="18.2" text-anchor="middle" font-family="Jost,sans-serif" font-size="8" font-weight="600" fill="#4285F4">9</text></svg></span>
-    <span><b>Google Calendar</b><small>Opens with all details filled in</small></span>
+    <span><b>Google Calendar</b><small data-t="gcalS">Opens with all details filled in</small></span>
     <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 6l6 6-6 6"/></svg>
   </a>
   <a class="cal-opt" id="ics" href="wieke-70.ics" download="Wieke-Schmitt-70th-Birthday.ics">
     <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="#2d1d14" stroke-width="1.5"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>
-    <span><b>Apple / Outlook / other</b><small>Download calendar file with reminders</small></span>
+    <span><b data-t="icsB">Apple / Outlook / other</b><small data-t="icsS">Download calendar file with reminders</small></span>
     <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 5v12M6 12l6 6 6-6"/></svg>
   </a>
-  <button class="close" id="sheetClose">Close</button>
+  <button class="close" id="sheetClose" data-t="close">Close</button>
 </div>
 
 <script>
 (function(){
-  /* ---------- CONFIG ---------- */
   var FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeY0ex1OoQ68j8zzNdZWIgJXQyW6VCikiiNrnY8g_ve09bx6g/formResponse";
   var ENTRY = {name:"entry.49508965", phone:"entry.838530952", att:"entry.328728847", guests:"entry.441095223", diet:"entry.1071741831", wish:"entry.697689105"};
   var EVENT_START = new Date("2027-01-09T11:30:00+07:00");
-  var GCAL = "https://calendar.google.com/calendar/render?action=TEMPLATE"
-    + "&text=" + encodeURIComponent("Wieke Schmitt's 70th Birthday")
-    + "&dates=20270109T043000Z/20270109T073000Z"
-    + "&details=" + encodeURIComponent("Celebrating seventy years of grace.\nSaturday, 9 January 2027, 11.30 WIB\nDress code: Black & White")
-    + "&location=" + encodeURIComponent("Lobby Lounge, Sheraton Grand Jakarta Gandaria City Hotel, Jl. Sultan Iskandar Muda, Kebayoran Lama, Jakarta 12240");
-
   var $ = function(id){return document.getElementById(id)};
 
-  /* ---------- Guest name from link: ?to=Tante+Rina ---------- */
-  try{
-    var to = new URLSearchParams(location.search).get("to");
-    if(to){ to = to.replace(/[<>]/g,"").slice(0,60); $("dearName").textContent = to; $("name").value = to; }
-  }catch(e){}
+  /* ---------- i18n ---------- */
+  var T = {
+    en:{
+      coverEyebrow:"A little note from", dear:"Dear", dearDefault:"my dear friend",
+      coverLine:"I’m turning seventy, and I would love to have you there.", open:"Open my invitation",
+      sideDate:"Saturday · 09 · 01 · 2027", sideLine:"Will you be my guest?",
+      heroEyebrow:"Seventy years, one afternoon", heroAsk:"Will you be <i>my guest?</i>", heroSub:"is turning seventy · 09 · 01 · 2027",
+      letterEyebrow:"A letter from me to you", salut:"Dear {n},",
+      l1:"Seventy years. I honestly don’t know where the time went, but I know exactly who made it beautiful. You are one of them.",
+      l2:"For this birthday I only wish for one thing: the people I love, together in one room, good food, a few toasts and a lot of laughter.",
+      l3:"So I would like to ask you, very sweetly: will you be my guest?", withLove:"With all my love",
+      galEyebrow:"Through the years", galTitle:"A few of my <i>favourite moments</i>",
+      c1:"Always up for an adventure", c2:"Evenings worth dressing up for", c3:"One more candle every year", c4:"And always a glass raised", swipe:"Swipe",
+      detEyebrow:"Where and when", detTitle:"Save the <i>date</i>", sat:"Saturday", jan:"January", tapCal:"Tap to add to your calendar",
+      timeP:"Lunch, a few little moments I’ve planned, and cake.",
+      ontime:"<b>Please come on time.</b> We begin at 11.30 sharp and finish at 15.00, and I’d love for you to be there for every part of it.",
+      routeH:"Getting there by car", r1:"Take the <b>JORR toll road</b> and exit at <b>Pondok Pinang</b>", r2:"Continue along <b>Jl. Metro Pondok Indah</b>",
+      r3:"Then <b>Jl. Sultan Iskandar Muda</b> to Gandaria City. The hotel is part of the complex",
+      routeTip:"Saturday traffic around Gandaria can be heavy, so do check Google Maps before you leave.",
+      maps:"Open in Google Maps", save:"Save the date",
+      cdEyebrow:"Counting down with me", cdTitle:"Seventy <i class=\"foil\">&amp; fabulous</i>", days:"Days", hours:"Hours", mins:"Mins", secs:"Secs",
+      dressEyebrow:"Dress code", dressName:"Black &amp; White", dressP:"Classic black, crisp white, or both together. Leave the gold to the room.",
+      giftEyebrow:"A little game", giftTitle:"No gifts for me, <i>please</i>",
+      giftLead:"Having you there is my present. Instead, let’s do a gift exchange: bring one wrapped gift, and everyone goes home with a surprise.",
+      s1:"Bring one wrapped gift", s2:"Put it on the gift table", s3:"Go home with a surprise",
+      rsvpEyebrow:"Kindly reply by 2 January 2027", rsvpTitle:"So, will you <i>come?</i>",
+      fName:"Your name", phName:"Full name", errName:"Please write your name so I know who is coming.", fPhone:"WhatsApp number",
+      fAtt:"Your answer", yesB:"Yes, I’ll be there", yesS:"Save me a seat", noB:"Sadly, I can’t", noS:"Celebrating from afar", errAtt:"Please choose one.",
+      gLegend:"Number of guests, including you", gLegendMax:"Guests, including you (up to {m})", person:"person", people:"people",
+      fDiet:"Dietary needs or allergies", phDiet:"e.g. vegetarian, no seafood (optional)",
+      fWish:"A wish for me", phWish:"A birthday wish, a favourite memory of us, or a few kind words…",
+      send:"Send my reply", sending:"Sending…", note:"Your reply comes straight to me.", fail:"Your reply could not be sent. Please check your connection and try again.",
+      received:"Reply received", again:"Edit or send another reply",
+      tYes:"See you there, <i>{n}</i>", tNo:"Thank you, <i>{n}</i>",
+      mYes:"Your seat is saved. It means so much to me that you’re coming. See you on the ninth.",
+      mNo:"I’ll miss you, but I’ll feel your love all the same. Thank you for letting me know.",
+      ty:"Thank you",
+      tyMsg:"for every laugh, every dinner and every year you’ve been part of my life. I can’t wait to see you on the ninth, and to celebrate seventy with the people who made it so wonderful.",
+      rDate:"Date", rDateV:"Sat, 9 Jan 2027", rTime:"Time", rPlace:"Place", toRsvp:"Reply to my invitation", finB:"See you soon",
+      sheetSub:"Saturday, 9 January 2027 · 11.30 – 15.00 WIB", gcalS:"Opens with all details filled in",
+      icsB:"Apple / Outlook / other", icsS:"Download calendar file with reminders", close:"Close"
+    },
+    id:{
+      coverEyebrow:"Sepucuk pesan dari", dear:"Untuk", dearDefault:"sahabatku tersayang",
+      coverLine:"Aku akan berusia tujuh puluh, dan aku ingin sekali kamu ada di sana.", open:"Buka undanganku",
+      sideDate:"Sabtu · 09 · 01 · 2027", sideLine:"Maukah kamu jadi tamuku?",
+      heroEyebrow:"Tujuh puluh tahun, satu siang", heroAsk:"Maukah kamu jadi <i>tamuku?</i>", heroSub:"genap tujuh puluh · 09 · 01 · 2027",
+      letterEyebrow:"Surat dariku untukmu", salut:"Untuk {n} tersayang,",
+      l1:"Tujuh puluh tahun. Rasanya cepat sekali, tapi aku tahu persis siapa yang membuatnya indah. Kamu salah satunya.",
+      l2:"Di ulang tahun ini aku hanya ingin satu hal: orang-orang yang kusayang berkumpul di satu ruangan, makan enak, bersulang, dan banyak tertawa.",
+      l3:"Jadi, izinkan aku bertanya dengan manis: maukah kamu jadi tamuku?", withLove:"Dengan segenap cinta",
+      galEyebrow:"Dari tahun ke tahun", galTitle:"Beberapa <i>momen favoritku</i>",
+      c1:"Selalu siap berpetualang", c2:"Malam istimewa, tampil istimewa", c3:"Satu lilin lagi setiap tahun", c4:"Dan selalu ada gelas yang diangkat", swipe:"Geser",
+      detEyebrow:"Kapan dan di mana", detTitle:"Simpan <i>tanggalnya</i>", sat:"Sabtu", jan:"Januari", tapCal:"Ketuk untuk masuk ke kalender",
+      timeP:"Makan siang, beberapa momen kecil yang sudah kusiapkan, dan kue.",
+      ontime:"<b>Mohon datang tepat waktu ya.</b> Acara dimulai tepat pukul 11.30 dan selesai pukul 15.00, dan aku ingin kamu ikut setiap momennya.",
+      routeH:"Rute dengan mobil", r1:"Lewat <b>Tol JORR</b>, keluar di <b>Pondok Pinang</b>", r2:"Lanjut ke <b>Jl. Metro Pondok Indah</b>",
+      r3:"Lalu <b>Jl. Sultan Iskandar Muda</b> menuju Gandaria City. Hotel berada di dalam kompleksnya",
+      routeTip:"Lalu lintas sekitar Gandaria di hari Sabtu bisa padat, jadi cek Google Maps sebelum berangkat ya.",
+      maps:"Buka di Google Maps", save:"Simpan tanggal",
+      cdEyebrow:"Hitung mundur bersamaku", cdTitle:"Tujuh puluh <i class=\"foil\">&amp; tetap memesona</i>", days:"Hari", hours:"Jam", mins:"Menit", secs:"Detik",
+      dressEyebrow:"Dress code", dressName:"Hitam &amp; Putih", dressP:"Hitam klasik, putih bersih, atau keduanya. Biarkan nuansa emas jadi milik ruangan.",
+      giftEyebrow:"Permainan kecil", giftTitle:"Tidak perlu kado <i>untukku</i>",
+      giftLead:"Kehadiranmu sudah jadi hadiah terindah. Sebagai gantinya, kita tukar kado: bawa satu kado terbungkus, dan semua tamu pulang membawa kejutan.",
+      s1:"Bawa satu kado terbungkus", s2:"Taruh di meja kado", s3:"Pulang membawa kejutan",
+      rsvpEyebrow:"Mohon konfirmasi paling lambat 2 Januari 2027", rsvpTitle:"Jadi, kamu <i>datang?</i>",
+      fName:"Nama", phName:"Nama lengkap", errName:"Tulis namamu ya, supaya aku tahu siapa yang datang.", fPhone:"Nomor WhatsApp",
+      fAtt:"Jawabanmu", yesB:"Ya, aku datang", yesS:"Simpankan satu kursi", noB:"Maaf, aku tidak bisa", noS:"Merayakan dari jauh", errAtt:"Pilih salah satu ya.",
+      gLegend:"Jumlah tamu, termasuk kamu", gLegendMax:"Jumlah tamu, termasuk kamu (maks. {m})", person:"orang", people:"orang",
+      fDiet:"Pantangan makanan atau alergi", phDiet:"mis. vegetarian, tanpa seafood (opsional)",
+      fWish:"Ucapan untukku", phWish:"Doa ulang tahun, kenangan favorit kita, atau beberapa kata manis…",
+      send:"Kirim jawabanku", sending:"Mengirim…", note:"Jawabanmu langsung sampai padaku.", fail:"Jawabanmu belum terkirim. Cek koneksi internet lalu coba lagi.",
+      received:"Jawaban diterima", again:"Ubah atau kirim jawaban lain",
+      tYes:"Sampai jumpa, <i>{n}</i>", tNo:"Terima kasih, <i>{n}</i>",
+      mYes:"Kursimu sudah kusimpan. Senang sekali kamu bisa datang. Sampai jumpa tanggal sembilan.",
+      mNo:"Aku akan merindukanmu, tapi rasa sayangmu tetap sampai. Terima kasih sudah mengabari.",
+      ty:"Terima kasih",
+      tyMsg:"untuk setiap tawa, setiap makan malam, dan setiap tahun kamu menjadi bagian dari hidupku. Aku tidak sabar bertemu denganmu tanggal sembilan, merayakan tujuh puluh bersama orang-orang yang membuatnya begitu indah.",
+      rDate:"Tanggal", rDateV:"Sab, 9 Jan 2027", rTime:"Waktu", rPlace:"Tempat", toRsvp:"Balas undanganku", finB:"Sampai jumpa",
+      sheetSub:"Sabtu, 9 Januari 2027 · 11.30 – 15.00 WIB", gcalS:"Langsung terbuka dengan detail lengkap",
+      icsB:"Apple / Outlook / lainnya", icsS:"Unduh file kalender beserta pengingat", close:"Tutup"
+    }
+  };
+  var params = new URLSearchParams(location.search);
+  var LANG = "en";
+  try{ LANG = localStorage.getItem("w70lang") || LANG; }catch(e){}
+  if(params.get("lang")==="id"||params.get("lang")==="en") LANG=params.get("lang");
+  var guestName = (params.get("to")||"").replace(/[<>]/g,"").slice(0,60).trim();
+  function t(k){return (T[LANG][k]!==undefined?T[LANG][k]:T.en[k])}
+  function esc(s){return s.replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+  var MAX=6; var q=parseInt(params.get("n"),10); if(q>=1&&q<=10) MAX=q;
+  var lastDone=null;
 
-  /* ---------- Gold dust / confetti ---------- */
+  function applyLang(){
+    document.documentElement.lang = LANG;
+    document.querySelectorAll("[data-t]").forEach(function(el){ el.innerHTML = t(el.getAttribute("data-t")); });
+    document.querySelectorAll("[data-tp]").forEach(function(el){ el.placeholder = t(el.getAttribute("data-tp")); });
+    $("dearName").textContent = guestName || t("dearDefault");
+    $("salut").textContent = t("salut").replace("{n}", guestName || (LANG==="id"?"kamu":"you"));
+    if(!guestName && LANG==="en") $("salut").textContent="Dear friend,";
+    if(!guestName && LANG==="id") $("salut").textContent="Untuk sahabatku tersayang,";
+    $("gLegend").textContent = MAX!==6 ? t("gLegendMax").replace("{m}",MAX) : t("gLegend");
+    document.querySelectorAll(".lang button").forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.lang===LANG?"true":"false"); });
+    renderG();
+    if(lastDone) renderThanks(lastDone.name,lastDone.coming);
+    var b=$("submitBtn"); if(!b.disabled) b.textContent=t("send");
+    $("gcal").href = gcal();
+  }
+  document.querySelectorAll(".lang button").forEach(function(b){
+    b.addEventListener("click",function(){ LANG=b.dataset.lang; try{localStorage.setItem("w70lang",LANG)}catch(e){} applyLang(); });
+  });
+
+  function gcal(){
+    var en = "Wieke turns seventy.\nSaturday, 9 January 2027, 11.30 to 15.00 WIB. Please arrive on time.\nDress code: Black & White\nBring one wrapped gift for the gift exchange.";
+    var id = "Wieke genap tujuh puluh.\nSabtu, 9 Januari 2027, pukul 11.30 sampai 15.00 WIB. Mohon datang tepat waktu.\nDress code: Hitam & Putih\nBawa satu kado terbungkus untuk tukar kado.";
+    return "https://calendar.google.com/calendar/render?action=TEMPLATE"
+      + "&text=" + encodeURIComponent(LANG==="id" ? "Ulang Tahun ke-70 Wieke Schmitt" : "Wieke Schmitt's 70th Birthday")
+      + "&dates=20270109T043000Z/20270109T080000Z"
+      + "&details=" + encodeURIComponent(LANG==="id"?id:en)
+      + "&location=" + encodeURIComponent("Lobby Lounge, Sheraton Grand Jakarta Gandaria City Hotel, Jl. Sultan Iskandar Muda, Kebayoran Lama, Jakarta 12240");
+  }
+
+  /* ---------- Confetti ---------- */
   var cv=$("dust"), cx=cv.getContext("2d"), parts=[], dpr=Math.min(window.devicePixelRatio||1,2), running=false;
   function size(){cv.width=innerWidth*dpr;cv.height=innerHeight*dpr;cv.style.width=innerWidth+"px";cv.style.height=innerHeight+"px";}
   size(); addEventListener("resize",size);
   var COLORS=["#ecd29b","#c9a35f","#f7f0e5","#b8904f","#e6c98c","#9a6c4a"];
   function burst(n,ox,oy){
-    var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches; if(reduce) return;
+    if(matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     for(var i=0;i<n;i++){
       var a=Math.random()*Math.PI*2, sp=3+Math.random()*7;
       parts.push({x:ox,y:oy,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp-5,g:.16+Math.random()*.08,w:4+Math.random()*6,h:2+Math.random()*4,
@@ -497,7 +755,7 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
     cx.setTransform(dpr,0,0,dpr,0,0); cx.clearRect(0,0,innerWidth,innerHeight);
     for(var i=parts.length-1;i>=0;i--){
       var p=parts[i]; p.vx*=.985; p.vy=p.vy*.985+p.g; p.x+=p.vx; p.y+=p.vy; p.r+=p.vr; p.life++;
-      var al=Math.max(0,1-p.life/p.max); cx.globalAlpha=al; cx.fillStyle=p.c;
+      cx.globalAlpha=Math.max(0,1-p.life/p.max); cx.fillStyle=p.c;
       cx.save(); cx.translate(p.x,p.y); cx.rotate(p.r);
       if(p.shape==="dot"){cx.beginPath();cx.arc(0,0,p.h*.7,0,6.28);cx.fill();}
       else cx.fillRect(-p.w/2,-p.h/2,p.w,p.h*Math.abs(Math.cos(p.life*.12)));
@@ -514,9 +772,17 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
     setTimeout(function(){$("cover").style.display="none";},1400);
   });
 
-  /* ---------- Reveal on scroll ---------- */
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}})},{threshold:.15});
+  /* ---------- Reveal ---------- */
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}})},{threshold:.12});
   document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+
+  /* ---------- Gallery dots ---------- */
+  var gal=$("gal"), dots=$("dots").children;
+  gal.addEventListener("scroll",function(){
+    var figs=gal.children, mid=gal.scrollLeft+gal.clientWidth/2, best=0, bd=1e9;
+    for(var i=0;i<figs.length;i++){var c=figs[i].offsetLeft+figs[i].offsetWidth/2, d=Math.abs(c-mid); if(d<bd){bd=d;best=i;}}
+    for(var j=0;j<dots.length;j++) dots[j].classList.toggle("on",j===best);
+  },{passive:true});
 
   /* ---------- Countdown ---------- */
   function pad(n){return (n<10?"0":"")+n}
@@ -527,24 +793,20 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
   }
   cd(); setInterval(cd,1000);
 
-  /* ---------- Save the date sheet ---------- */
-  $("gcal").href=GCAL;
+  /* ---------- Sheet ---------- */
   function openSheet(){$("sheet").classList.add("show");$("sheetBg").classList.add("show");}
   function closeSheet(){$("sheet").classList.remove("show");$("sheetBg").classList.remove("show");}
-  $("dateCard").addEventListener("click",openSheet);
-  $("saveBtn").addEventListener("click",openSheet);
+  ["dateCard","saveBtn","saveBtn2"].forEach(function(id){$(id).addEventListener("click",openSheet)});
   $("sheetBg").addEventListener("click",closeSheet);
   $("sheetClose").addEventListener("click",closeSheet);
   addEventListener("keydown",function(e){if(e.key==="Escape")closeSheet();});
 
-  /* ---------- RSVP form ---------- */
-  var guests=1, MAX=6;
-  try{var q=parseInt(new URLSearchParams(location.search).get("n"),10); if(q>=1&&q<=10) MAX=q;}catch(e){}
-  function renderG(){ $("guests").innerHTML=guests+"<small>"+(guests===1?"person":"people")+"</small>"; $("minus").disabled=guests<=1; $("plus").disabled=guests>=MAX; }
+  /* ---------- RSVP ---------- */
+  var guests=1;
+  function renderG(){ $("guests").innerHTML=guests+"<small>"+(guests===1?t("person"):t("people"))+"</small>"; $("minus").disabled=guests<=1; $("plus").disabled=guests>=MAX; }
   $("minus").onclick=function(){if(guests>1){guests--;renderG();}};
   $("plus").onclick=function(){if(guests<MAX){guests++;renderG();}};
-  renderG();
-  if(MAX!==6) $("gLegend").textContent="Guests, including you (up to "+MAX+")";
+  if(guestName) $("name").value=guestName;
   document.querySelectorAll('input[name="att"]').forEach(function(r){
     r.addEventListener("change",function(){
       $("f-att").classList.remove("bad");
@@ -559,35 +821,44 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
     if(!name){$("f-name").classList.add("bad");ok=false;}
     if(!att){$("f-att").classList.add("bad");ok=false;}
     if(!ok){ (document.querySelector(".field.bad input")||$("f-att")).scrollIntoView({behavior:"smooth",block:"center"}); return; }
-    var coming = att==="Hadir";
-    var body=new URLSearchParams();
+    var coming=att==="Hadir", body=new URLSearchParams();
     body.append(ENTRY.name,name);
     body.append(ENTRY.phone,$("phone").value.trim());
     body.append(ENTRY.att,att);
     body.append(ENTRY.guests,String(coming?guests:0));
     body.append(ENTRY.diet,coming?$("diet").value.trim():"");
     body.append(ENTRY.wish,$("wish").value.trim());
-    var btn=$("submitBtn"); btn.disabled=true; btn.textContent="Sending…";
+    var btn=$("submitBtn"); btn.disabled=true; btn.textContent=t("sending");
     fetch(FORM_URL,{method:"POST",mode:"no-cors",body:body}).then(function(){done(name,coming)}).catch(function(){
-      btn.disabled=false; btn.textContent="Send my RSVP";
-      alertBox("Your reply could not be sent. Please check your connection and try again.");
+      btn.disabled=false; btn.textContent=t("send"); var n=$("note"); n.textContent=t("fail"); n.style.color="#9b3b2a";
     });
   });
-  function alertBox(msg){var n=document.querySelector(".note");n.textContent=msg;n.style.color="#9b3b2a";}
-  function done(name,coming){
-    var ws=name.split(/\s+/), first=ws[0]; if(/^(tante|om|bu|ibu|pak|bapak|oma|opa|mbak|mas|kak|bude|pakde|tan|mrs\.?|mr\.?|ms\.?|dr\.?|tante)$/i.test(first)&&ws[1]) first=ws[0]+' '+ws[1];
-    $("rsvpForm").style.display="none";
-    var t=$("thanks"); t.classList.add("show");
-    $("thanksTitle").innerHTML = coming ? "See you there, <i>"+esc(first)+"</i>" : "Thank you, <i>"+esc(first)+"</i>";
-    $("thanksMsg").textContent = coming ? "Your seat is noted. We can't wait to celebrate Wieke with you." : "You will be missed. Your love will reach her all the same.";
-    var w=$("wish").value.trim(); var we=$("wishEcho");
-    if(w){we.hidden=false;we.textContent="“"+w+"”";} else we.hidden=true;
-    $("thanksActions").innerHTML = coming ? '<button class="btn btn-dark" type="button" id="thanksSave">Save the date</button>' : "";
-    if(coming){ $("thanksSave").onclick=openSheet; var r=t.getBoundingClientRect(); burst(140,innerWidth/2,Math.max(120,r.top)); }
-    t.scrollIntoView({behavior:"smooth",block:"center"});
+  function firstName(name){
+    var ws=name.split(/\s+/), f=ws[0];
+    if(/^(tante|om|bu|ibu|pak|bapak|oma|opa|mbak|mas|kak|pakde|tan|mrs\.?|mr\.?|ms\.?|dr\.?)$/i.test(f)&&ws[1]) f=ws[0]+" "+ws[1];
+    return f;
   }
-  $("againBtn").onclick=function(){ $("thanks").classList.remove("show"); $("rsvpForm").style.display=""; var b=$("submitBtn"); b.disabled=false; b.textContent="Send my RSVP"; };
-  function esc(s){return s.replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+  function renderThanks(name,coming){
+    var f=esc(firstName(name));
+    $("thanksTitle").innerHTML = t(coming?"tYes":"tNo").replace("{n}",f);
+    $("thanksMsg").textContent = t(coming?"mYes":"mNo");
+    $("thanksActions").innerHTML = coming ? '<button class="btn btn-dark" type="button" id="thanksSave">'+t("save")+'</button>' : "";
+    if(coming) $("thanksSave").onclick=openSheet;
+  }
+  function done(name,coming){
+    lastDone={name:name,coming:coming};
+    $("rsvpForm").style.display="none";
+    var th=$("thanks"); th.classList.add("show");
+    renderThanks(name,coming);
+    var w=$("wish").value.trim(), we=$("wishEcho");
+    if(w){we.hidden=false;we.textContent="“"+w+"”";} else we.hidden=true;
+    $("toRsvp").style.display="none";
+    if(coming){ var r=th.getBoundingClientRect(); burst(140,innerWidth/2,Math.max(120,r.top)); }
+    th.scrollIntoView({behavior:"smooth",block:"center"});
+  }
+  $("againBtn").onclick=function(){ lastDone=null; $("thanks").classList.remove("show"); $("rsvpForm").style.display=""; $("toRsvp").style.display=""; var b=$("submitBtn"); b.disabled=false; b.textContent=t("send"); };
+
+  applyLang();
 })();
 </script>
 </body>
