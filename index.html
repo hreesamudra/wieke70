@@ -56,7 +56,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .cover-frame{position:absolute;inset:max(18px,3vh) max(18px,3vw);border:1px solid rgba(216,183,122,.35);pointer-events:none}
 .cover-frame:before{content:"";position:absolute;inset:7px;border:1px solid rgba(216,183,122,.16)}
 .cover-photo{width:150px;height:196px;margin:0 auto 26px;border-radius:999px 999px 6px 6px;overflow:hidden;box-shadow:0 0 0 1px rgba(216,183,122,.55),0 0 0 7px rgba(34,21,14,1),0 0 0 8px rgba(216,183,122,.28)}
-.cover-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.cover-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 14%}
 .cover-name{font-family:var(--serif);font-weight:400;font-size:clamp(40px,11vw,58px);line-height:1;letter-spacing:.01em;margin:14px 0 6px}
 .cover-name i{font-style:italic}
 .cover-sub{font-family:var(--serif);font-style:italic;font-size:21px;color:var(--sand)}
@@ -77,7 +77,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @media (min-width:1024px){
   .shell{display:grid;grid-template-columns:minmax(0,1fr) 520px}
   .side{display:block;position:sticky;top:0;height:100vh;overflow:hidden;background:var(--espresso)}
-  .side img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;filter:saturate(.92) contrast(1.02);transform:scale(1.04);animation:slowzoom 30s ease-in-out infinite alternate}
+  .side img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;filter:saturate(.92) contrast(1.02);transform:scale(1.04);animation:slowzoom 30s ease-in-out infinite alternate}
   @keyframes slowzoom{to{transform:scale(1.12)}}
   .side:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(34,21,14,.05) 0%,rgba(34,21,14,.15) 40%,rgba(34,21,14,.78) 68%,rgba(34,21,14,.96) 100%)}
   .side-cap{position:absolute;left:56px;bottom:56px;right:56px;z-index:2;color:var(--ivory)}
@@ -110,7 +110,7 @@ section{position:relative;padding:96px 28px;overflow:hidden}
 .hero .eyebrow{color:var(--gold-deep)}
 .arch{position:relative;width:min(300px,78vw);aspect-ratio:3/4;margin:30px auto 0}
 .arch .ph{position:absolute;inset:0;border-radius:999px 999px 8px 8px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(58,37,25,.55)}
-.arch .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 16%}
+.arch .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 10%}
 .arch .ring{position:absolute;inset:-12px;border-radius:999px 999px 14px 14px;border:1px solid var(--gold);opacity:.75}
 .arch .ring2{position:absolute;inset:-22px;border-radius:999px 999px 18px 18px;border:1px solid var(--gold);opacity:.28}
 .seal{position:absolute;right:-30px;bottom:34px;width:104px;height:104px;z-index:3;filter:drop-shadow(0 12px 18px rgba(34,21,14,.35))}
@@ -284,7 +284,7 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
         <div class="eyebrow rv">You are invited to celebrate</div>
         <div class="arch rv d1">
           <div class="ring2"></div><div class="ring"></div>
-          <div class="ph"><img src="assets/wieke.jpg" alt="Wieke Schmitt holding a glass of champagne"></div>
+          <div class="ph"><img src="assets/wieke.jpg" alt="Wieke Schmitt"></div>
           <div class="seal" aria-label="70 years of grace">
             <div class="disc"></div>
             <svg class="txt" viewBox="0 0 100 100" aria-hidden="true">
@@ -310,7 +310,7 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
         <div class="eyebrow rv" style="color:var(--gold-hi)">A celebration of a life well lived</div>
         <div class="rule rv"><svg viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="currentColor"/></svg></div>
         <p class="quote rv">“Seventy years of laughter, love, and impeccable taste. Come raise a glass with us.”</p>
-        <p class="body rv">With great joy, we invite you to an afternoon of good company, good food and a few long-overdue toasts in honour of Wieke. Your presence is the only gift she asked for.</p>
+        <p class="body rv">With great joy, we invite you to an afternoon of good company, good food and a few long-overdue toasts in honour of Wieke. Your presence would mean the world to her.</p>
         <div class="eyebrow by rv">With love, the family</div>
       </div>
     </section>
@@ -368,11 +368,11 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
         </div>
         <div class="dress rv">
           <div class="eyebrow" style="color:var(--latte)">Dress code</div>
-          <div class="lead" style="color:var(--ivory);margin-top:8px">Champagne, Gold &amp; Brown</div>
+          <div class="lead" style="color:var(--ivory);margin-top:8px">Black &amp; White</div>
           <div class="swatches" aria-hidden="true">
-            <i style="background:#f3e6cf"></i><i style="background:#e2c999"></i><i style="background:linear-gradient(135deg,#a8803f,#ecd29b,#a8803f)"></i><i style="background:#9a6c4a"></i><i style="background:#5a3a27"></i>
+            <i style="background:#0e0b09"></i><i style="background:linear-gradient(90deg,#0e0b09 50%,#fbf8f2 50%)"></i><i style="background:#fbf8f2"></i>
           </div>
-          <p>Soft neutrals, a touch of shimmer. Dress to celebrate.</p>
+          <p>Classic black, crisp white, or both together. Let the room glow gold around you.</p>
         </div>
       </div>
     </section>
@@ -403,12 +403,16 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
             <div class="err">Please choose one.</div>
           </div>
           <div class="field guests-wrap" id="guestsWrap">
-            <span class="legend">Number of guests, including you</span>
+            <span class="legend" id="gLegend">Number of guests, including you</span>
             <div class="stepper">
               <button type="button" id="minus" aria-label="Fewer guests">−</button>
               <output id="guests" aria-live="polite">1<small>person</small></output>
               <button type="button" id="plus" aria-label="More guests">+</button>
             </div>
+          </div>
+          <div class="field guests-wrap" id="dietWrap">
+            <label for="diet">Dietary needs or allergies</label>
+            <input id="diet" name="diet" type="text" placeholder="e.g. vegetarian, no seafood (optional)" maxlength="120">
           </div>
           <div class="field">
             <label for="wish">A wish for Wieke</label>
@@ -459,12 +463,12 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
 (function(){
   /* ---------- CONFIG ---------- */
   var FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeY0ex1OoQ68j8zzNdZWIgJXQyW6VCikiiNrnY8g_ve09bx6g/formResponse";
-  var ENTRY = {name:"entry.49508965", phone:"entry.838530952", att:"entry.328728847", guests:"entry.441095223", wish:"entry.697689105"};
+  var ENTRY = {name:"entry.49508965", phone:"entry.838530952", att:"entry.328728847", guests:"entry.441095223", diet:"entry.1071741831", wish:"entry.697689105"};
   var EVENT_START = new Date("2027-01-09T11:30:00+07:00");
   var GCAL = "https://calendar.google.com/calendar/render?action=TEMPLATE"
     + "&text=" + encodeURIComponent("Wieke Schmitt's 70th Birthday")
     + "&dates=20270109T043000Z/20270109T073000Z"
-    + "&details=" + encodeURIComponent("Celebrating seventy years of grace.\nSaturday, 9 January 2027, 11.30 WIB\nDress code: Champagne, Gold & Brown")
+    + "&details=" + encodeURIComponent("Celebrating seventy years of grace.\nSaturday, 9 January 2027, 11.30 WIB\nDress code: Black & White")
     + "&location=" + encodeURIComponent("Lobby Lounge, Sheraton Grand Jakarta Gandaria City Hotel, Jl. Sultan Iskandar Muda, Kebayoran Lama, Jakarta 12240");
 
   var $ = function(id){return document.getElementById(id)};
@@ -535,14 +539,16 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
 
   /* ---------- RSVP form ---------- */
   var guests=1, MAX=6;
+  try{var q=parseInt(new URLSearchParams(location.search).get("n"),10); if(q>=1&&q<=10) MAX=q;}catch(e){}
   function renderG(){ $("guests").innerHTML=guests+"<small>"+(guests===1?"person":"people")+"</small>"; $("minus").disabled=guests<=1; $("plus").disabled=guests>=MAX; }
   $("minus").onclick=function(){if(guests>1){guests--;renderG();}};
   $("plus").onclick=function(){if(guests<MAX){guests++;renderG();}};
   renderG();
+  if(MAX!==6) $("gLegend").textContent="Guests, including you (up to "+MAX+")";
   document.querySelectorAll('input[name="att"]').forEach(function(r){
     r.addEventListener("change",function(){
       $("f-att").classList.remove("bad");
-      $("guestsWrap").classList.toggle("off", r.value!=="Hadir" && r.checked);
+      var off=r.value!=="Hadir" && r.checked; $("guestsWrap").classList.toggle("off",off); $("dietWrap").classList.toggle("off",off);
     });
   });
   $("name").addEventListener("input",function(){$("f-name").classList.remove("bad")});
@@ -559,6 +565,7 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
     body.append(ENTRY.phone,$("phone").value.trim());
     body.append(ENTRY.att,att);
     body.append(ENTRY.guests,String(coming?guests:0));
+    body.append(ENTRY.diet,coming?$("diet").value.trim():"");
     body.append(ENTRY.wish,$("wish").value.trim());
     var btn=$("submitBtn"); btn.disabled=true; btn.textContent="Sending…";
     fetch(FORM_URL,{method:"POST",mode:"no-cors",body:body}).then(function(){done(name,coming)}).catch(function(){
