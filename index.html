@@ -700,7 +700,6 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
   };
   var params = new URLSearchParams(location.search);
   var LANG = "en";
-  try{ LANG = localStorage.getItem("w70lang") || LANG; }catch(e){}
   if(params.get("lang")==="id"||params.get("lang")==="en") LANG=params.get("lang");
   var guestName = (params.get("to")||"").replace(/[<>]/g,"").slice(0,60).trim();
   function t(k){return (T[LANG][k]!==undefined?T[LANG][k]:T.en[k])}
@@ -724,7 +723,7 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
     $("gcal").href = gcal();
   }
   document.querySelectorAll(".lang button").forEach(function(b){
-    b.addEventListener("click",function(){ LANG=b.dataset.lang; try{localStorage.setItem("w70lang",LANG)}catch(e){} applyLang(); });
+    b.addEventListener("click",function(){ LANG=b.dataset.lang; applyLang(); });
   });
 
   function gcal(){
