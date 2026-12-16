@@ -322,6 +322,31 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
 .closing .fin{margin-top:46px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--latte)}
 .closing .fin b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:22px;letter-spacing:0;text-transform:none;display:block;margin-bottom:8px;color:var(--gold-hi)}
 
+/* ---------- maroon accents ---------- */
+:root{--wine:#6e1d2b;--wine-deep:#3f0f19;--wine-mid:#561624;--rosegold:#c98f86}
+.letter{background:radial-gradient(120% 80% at 50% 0%,#64192a 0%,var(--wine-deep) 75%)!important}
+.wax{background:radial-gradient(circle at 35% 30%,#9a3041,#5c1220 70%)!important;color:var(--gold-hi)!important;box-shadow:0 8px 18px -6px rgba(0,0,0,.55),inset 0 0 0 3px rgba(236,210,155,.28),inset 0 -6px 10px rgba(0,0,0,.25)!important}
+.paper .ask{color:var(--wine)!important}
+.hero-ask i,.light .h2 i,.ivory .h2 i,.gallery .h2 i,.gift .h2 i{color:var(--wine)}
+.rule{color:var(--wine)}
+.ontime{border-color:rgba(110,29,43,.45)!important}
+.ontime svg{color:var(--wine)!important}
+.route li:before{border-color:var(--wine)!important}
+.route ol:before{background:rgba(110,29,43,.35)!important}
+.gift .box{color:var(--wine)!important}
+.gnote{margin-top:18px;font-family:var(--serif);font-style:italic;font-size:19px;color:var(--wine)}
+.choice input:checked+span{background:var(--wine)!important;border-color:var(--wine)!important}
+.dots i.on{background:var(--wine)!important}
+.gal figure .im{box-shadow:0 0 0 1px rgba(110,29,43,.12),0 24px 44px -28px rgba(63,15,25,.7)!important}
+.cocoa{background:linear-gradient(180deg,var(--cocoa) 0%,#2c1c13 55%,var(--wine-deep) 100%)!important}
+.dress .lead{font-style:italic}
+.swatches i{box-shadow:0 0 0 1px rgba(236,210,155,.45)!important}
+.closing{background:radial-gradient(90% 55% at 50% 0%,#5e1827 0%,var(--wine-deep) 45%,var(--espresso) 100%)!important}
+.closing .mini{box-shadow:0 0 0 1px rgba(216,183,122,.6),0 0 0 8px var(--wine-deep),0 0 0 9px rgba(216,183,122,.3)!important}
+#cover{background:radial-gradient(100% 70% at 50% 0%,#4e1520 0%,var(--espresso) 70%)!important}
+.lang button[aria-pressed="true"]{color:var(--wine-deep)}
+.date-card .day{color:var(--ink)}
+
 </style>
 </head>
 <body class="locked">
@@ -393,7 +418,7 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
       <div class="wrap">
         <div class="eyebrow rv center" style="color:var(--gold-hi);margin-bottom:40px" data-t="letterEyebrow">A letter from me to you</div>
         <div class="paper rv d1">
-          <div class="wax">W</div>
+          <div class="wax" aria-hidden="true">W</div>
           <div class="salut" id="salut" data-t="salut">Dear you,</div>
           <p data-t="l1">Seventy years. I honestly don’t know where the time went, but I know exactly who made it beautiful. You are one of them.</p>
           <p data-t="l2">For this birthday I only wish for one thing: the people I love, together in one room, good food, a few toasts and a lot of laughter.</p>
@@ -489,7 +514,7 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
           <div class="eyebrow" style="color:var(--latte)" data-t="dressEyebrow">Dress code</div>
           <div class="lead" style="color:var(--ivory);margin-top:8px" data-t="dressName">Black &amp; White</div>
           <div class="swatches" aria-hidden="true">
-            <i style="background:#0e0b09"></i><i style="background:linear-gradient(90deg,#0e0b09 50%,#fbf8f2 50%)"></i><i style="background:#fbf8f2"></i>
+            <i style="background:#7b1e2e"></i><i style="background:#5c1622"></i><i style="background:#8a2a3c"></i><i style="background:#5a2a45"></i>
           </div>
           <p data-t="dressP">Classic black, crisp white, or both together. Leave the gold to the room.</p>
         </div>
@@ -503,11 +528,7 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
         <div class="eyebrow rv" data-t="giftEyebrow">A little game</div>
         <h2 class="h2 rv d1" data-t="giftTitle">No gifts for me, <i>please</i></h2>
         <p class="lead rv d2" data-t="giftLead">Having you there is my present. Instead, let’s do a gift exchange: bring one wrapped gift, and everyone goes home with a surprise.</p>
-        <div class="steps rv">
-          <div><b>1</b><span data-t="s1">Bring one wrapped gift</span></div>
-          <div><b>2</b><span data-t="s2">Put it on the gift table</span></div>
-          <div><b>3</b><span data-t="s3">Go home with a surprise</span></div>
-        </div>
+        <p class="gnote rv" data-t="giftNote">Just hand it in when you arrive.</p>
       </div>
     </section>
 
@@ -618,82 +639,82 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
   /* ---------- i18n ---------- */
   var T = {
     en:{
-      coverEyebrow:"A little note from", dear:"Dear", dearDefault:"my dear friend",
-      coverLine:"I’m turning seventy, and I would love to have you there.", open:"Open my invitation",
+      coverEyebrow:"With love, from", dear:"Dear", dearDefault:"friends &amp; family",
+      coverLine:"I’m turning seventy, and I’d love to celebrate it with you.", open:"Open the invitation",
       sideDate:"Saturday · 09 · 01 · 2027", sideLine:"Will you be my guest?",
-      heroEyebrow:"Seventy years, one afternoon", heroAsk:"Will you be <i>my guest?</i>", heroSub:"is turning seventy · 09 · 01 · 2027",
-      letterEyebrow:"A letter from me to you", salut:"Dear {n},",
-      l1:"Seventy years. I honestly don’t know where the time went, but I know exactly who made it beautiful. You are one of them.",
-      l2:"For this birthday I only wish for one thing: the people I love, together in one room, good food, a few toasts and a lot of laughter.",
-      l3:"So I would like to ask you, very sweetly: will you be my guest?", withLove:"With all my love",
-      galEyebrow:"Through the years", galTitle:"A few of my <i>favourite moments</i>",
-      c1:"Always up for an adventure", c2:"Evenings worth dressing up for", c3:"One more candle every year", c4:"And always a glass raised", swipe:"Swipe",
-      detEyebrow:"Where and when", detTitle:"Save the <i>date</i>", sat:"Saturday", jan:"January", tapCal:"Tap to add to your calendar",
-      timeP:"Lunch, a few little moments I’ve planned, and cake.",
-      ontime:"<b>Please come on time.</b> We begin at 11.30 sharp and finish at 15.00, and I’d love for you to be there for every part of it.",
+      heroEyebrow:"A birthday invitation", heroAsk:"Will you be <i>my guest?</i>", heroSub:"turns seventy on 9 January 2027",
+      letterEyebrow:"A note from me", salut:"Dear friends and family,",
+      l1:"Somehow I’m turning seventy. I still don’t know where all those years went, but I know who filled them with so much laughter and love. It was all of you.",
+      l2:"So this year I’d like to keep it simple and sweet. Good food, a few toasts, and everyone I love together in one room.",
+      l3:"It would mean the world to me if you came. Will you be my guest?", withLove:"With love",
+      galEyebrow:"Through the years", galTitle:"A few moments <i>I hold dear</i>",
+      c1:"Up in the mountains", c2:"Dinner by the aquarium", c3:"Another candle, another wish", c4:"Cheers to many more", swipe:"Swipe",
+      detEyebrow:"The day", detTitle:"Save the <i>date</i>", sat:"Saturday", jan:"January", tapCal:"Tap to add to your calendar",
+      timeP:"Lunch, cake and a few little surprises along the way.",
+      ontime:"<b>Please come on time.</b> We start at 11.30 and finish at 15.00, and I’d hate for you to miss any of it.",
       routeH:"Getting there by car", r1:"Take the <b>JORR toll road</b> and exit at <b>Pondok Pinang</b>", r2:"Continue along <b>Jl. Metro Pondok Indah</b>",
-      r3:"Then <b>Jl. Sultan Iskandar Muda</b> to Gandaria City. The hotel is part of the complex",
-      routeTip:"Saturday traffic around Gandaria can be heavy, so do check Google Maps before you leave.",
+      r3:"Then <b>Jl. Sultan Iskandar Muda</b> to Gandaria City, where the hotel is",
+      routeTip:"Traffic around Gandaria gets busy on Saturdays, so check Google Maps before heading out.",
       maps:"Open in Google Maps", save:"Save the date",
-      cdEyebrow:"Counting down with me", cdTitle:"Seventy <i class=\"foil\">&amp; fabulous</i>", days:"Days", hours:"Hours", mins:"Mins", secs:"Secs",
-      dressEyebrow:"Dress code", dressName:"Black &amp; White", dressP:"Classic black, crisp white, or both together. Leave the gold to the room.",
-      giftEyebrow:"A little game", giftTitle:"No gifts for me, <i>please</i>",
-      giftLead:"Having you there is my present. Instead, let’s do a gift exchange: bring one wrapped gift, and everyone goes home with a surprise.",
-      s1:"Bring one wrapped gift", s2:"Put it on the gift table", s3:"Go home with a surprise",
+      cdEyebrow:"Until we celebrate", cdTitle:"Not long <i>now</i>", days:"Days", hours:"Hours", mins:"Mins", secs:"Secs",
+      dressEyebrow:"What to wear", dressName:"Shades of wine", dressP:"Burgundy, maroon, wine or plum, whatever you love wearing. Just leave the white to me.",
+      giftEyebrow:"About gifts", giftTitle:"Please, no gifts <i>for me</i>",
+      giftLead:"Having you there is more than enough. If you’d like to bring something, let’s do a gift exchange instead. Bring one wrapped gift, and you’ll go home with someone else’s.",
+      giftNote:"Just hand it in when you arrive.",
       rsvpEyebrow:"Kindly reply by 2 January 2027", rsvpTitle:"So, will you <i>come?</i>",
-      fName:"Your name", phName:"Full name", errName:"Please write your name so I know who is coming.", fPhone:"WhatsApp number",
-      fAtt:"Your answer", yesB:"Yes, I’ll be there", yesS:"Save me a seat", noB:"Sadly, I can’t", noS:"Celebrating from afar", errAtt:"Please choose one.",
+      fName:"Your name", phName:"Full name", errName:"Please write your name so I know who’s coming.", fPhone:"WhatsApp number",
+      fAtt:"Your answer", yesB:"Yes, I’ll be there", yesS:"Count me in", noB:"Sadly, I can’t", noS:"Sending my love", errAtt:"Please choose one.",
       gLegend:"Number of guests, including you", gLegendMax:"Guests, including you (up to {m})", person:"person", people:"people",
       fDiet:"Dietary needs or allergies", phDiet:"e.g. vegetarian, no seafood (optional)",
-      fWish:"A wish for me", phWish:"A birthday wish, a favourite memory of us, or a few kind words…",
-      send:"Send my reply", sending:"Sending…", note:"Your reply comes straight to me.", fail:"Your reply could not be sent. Please check your connection and try again.",
+      fWish:"A little note for me", phWish:"A wish, a memory of us, anything you’d like to say…",
+      send:"Send my reply", sending:"Sending…", note:"Your reply comes straight to me.", fail:"Your reply couldn’t be sent. Please check your connection and try again.",
       received:"Reply received", again:"Edit or send another reply",
       tYes:"See you there, <i>{n}</i>", tNo:"Thank you, <i>{n}</i>",
-      mYes:"Your seat is saved. It means so much to me that you’re coming. See you on the ninth.",
-      mNo:"I’ll miss you, but I’ll feel your love all the same. Thank you for letting me know.",
+      mYes:"I’m so happy you’re coming. See you on the ninth.",
+      mNo:"I’ll miss you, but thank you for letting me know. I’ll feel your love from wherever you are.",
       ty:"Thank you",
-      tyMsg:"for every laugh, every dinner and every year you’ve been part of my life. I can’t wait to see you on the ninth, and to celebrate seventy with the people who made it so wonderful.",
-      rDate:"Date", rDateV:"Sat, 9 Jan 2027", rTime:"Time", rPlace:"Place", toRsvp:"Reply to my invitation", finB:"See you soon",
-      sheetSub:"Saturday, 9 January 2027 · 11.30 – 15.00 WIB", gcalS:"Opens with all details filled in",
-      icsB:"Apple / Outlook / other", icsS:"Download calendar file with reminders", close:"Close"
+      tyMsg:"for being part of my seventy years. Every dinner, every phone call, every laugh along the way. I can’t wait to see you all on the ninth.",
+      rDate:"Date", rDateV:"Sat, 9 Jan 2027", rTime:"Time", rPlace:"Place", toRsvp:"Reply to the invitation", finB:"See you soon",
+      sheetSub:"Saturday, 9 January 2027 · 11.30 – 15.00 WIB", gcalS:"Opens with all the details filled in",
+      icsB:"Apple / Outlook / other", icsS:"Download the calendar file with reminders", close:"Close"
     },
     id:{
-      coverEyebrow:"Sepucuk pesan dari", dear:"Untuk", dearDefault:"sahabatku tersayang",
-      coverLine:"Aku akan berusia tujuh puluh, dan aku ingin sekali kamu ada di sana.", open:"Buka undanganku",
-      sideDate:"Sabtu · 09 · 01 · 2027", sideLine:"Maukah kamu jadi tamuku?",
-      heroEyebrow:"Tujuh puluh tahun, satu siang", heroAsk:"Maukah kamu jadi <i>tamuku?</i>", heroSub:"genap tujuh puluh · 09 · 01 · 2027",
-      letterEyebrow:"Surat dariku untukmu", salut:"Untuk {n} tersayang,",
-      l1:"Tujuh puluh tahun. Rasanya cepat sekali, tapi aku tahu persis siapa yang membuatnya indah. Kamu salah satunya.",
-      l2:"Di ulang tahun ini aku hanya ingin satu hal: orang-orang yang kusayang berkumpul di satu ruangan, makan enak, bersulang, dan banyak tertawa.",
-      l3:"Jadi, izinkan aku bertanya dengan manis: maukah kamu jadi tamuku?", withLove:"Dengan segenap cinta",
-      galEyebrow:"Dari tahun ke tahun", galTitle:"Beberapa <i>momen favoritku</i>",
-      c1:"Selalu siap berpetualang", c2:"Malam istimewa, tampil istimewa", c3:"Satu lilin lagi setiap tahun", c4:"Dan selalu ada gelas yang diangkat", swipe:"Geser",
-      detEyebrow:"Kapan dan di mana", detTitle:"Simpan <i>tanggalnya</i>", sat:"Sabtu", jan:"Januari", tapCal:"Ketuk untuk masuk ke kalender",
-      timeP:"Makan siang, beberapa momen kecil yang sudah kusiapkan, dan kue.",
-      ontime:"<b>Mohon datang tepat waktu ya.</b> Acara dimulai tepat pukul 11.30 dan selesai pukul 15.00, dan aku ingin kamu ikut setiap momennya.",
+      coverEyebrow:"Dengan cinta, dari", dear:"Untuk", dearDefault:"keluarga &amp; sahabat tersayang",
+      coverLine:"Aku genap tujuh puluh tahun, dan ingin sekali merayakannya bersama kalian.", open:"Buka undangan",
+      sideDate:"Sabtu · 09 · 01 · 2027", sideLine:"Maukah kalian jadi tamuku?",
+      heroEyebrow:"Undangan ulang tahun", heroAsk:"Maukah kalian <i>jadi tamuku?</i>", heroSub:"genap tujuh puluh pada 9 Januari 2027",
+      letterEyebrow:"Sepucuk pesan dariku", salut:"Untuk keluarga dan sahabat tersayang,",
+      l1:"Tidak terasa aku sudah tujuh puluh tahun. Entah ke mana perginya semua tahun itu, tapi aku tahu siapa yang mengisinya dengan begitu banyak tawa dan cinta. Kalian semua.",
+      l2:"Tahun ini aku ingin merayakannya dengan sederhana dan hangat. Makan enak, bersulang, dan semua orang yang kusayangi berkumpul di satu ruangan.",
+      l3:"Kehadiran kalian akan sangat berarti untukku. Maukah kalian jadi tamuku?", withLove:"Dengan cinta",
+      galEyebrow:"Dari tahun ke tahun", galTitle:"Beberapa momen <i>yang kusayang</i>",
+      c1:"Di atas pegunungan", c2:"Makan malam yang cantik", c3:"Satu lilin, satu doa", c4:"Bersulang untuk tahun-tahun berikutnya", swipe:"Geser",
+      detEyebrow:"Hari istimewanya", detTitle:"Simpan <i>tanggalnya</i>", sat:"Sabtu", jan:"Januari", tapCal:"Ketuk untuk masuk ke kalender",
+      timeP:"Makan siang, kue, dan beberapa kejutan kecil.",
+      ontime:"<b>Mohon datang tepat waktu ya.</b> Acara mulai pukul 11.30 dan selesai pukul 15.00. Sayang sekali kalau ada momen yang terlewat.",
       routeH:"Rute dengan mobil", r1:"Lewat <b>Tol JORR</b>, keluar di <b>Pondok Pinang</b>", r2:"Lanjut ke <b>Jl. Metro Pondok Indah</b>",
-      r3:"Lalu <b>Jl. Sultan Iskandar Muda</b> menuju Gandaria City. Hotel berada di dalam kompleksnya",
-      routeTip:"Lalu lintas sekitar Gandaria di hari Sabtu bisa padat, jadi cek Google Maps sebelum berangkat ya.",
+      r3:"Lalu <b>Jl. Sultan Iskandar Muda</b> sampai Gandaria City, tempat hotelnya berada",
+      routeTip:"Sabtu siang sekitar Gandaria biasanya ramai, jadi cek Google Maps dulu sebelum berangkat ya.",
       maps:"Buka di Google Maps", save:"Simpan tanggal",
-      cdEyebrow:"Hitung mundur bersamaku", cdTitle:"Tujuh puluh <i class=\"foil\">&amp; tetap memesona</i>", days:"Hari", hours:"Jam", mins:"Menit", secs:"Detik",
-      dressEyebrow:"Dress code", dressName:"Hitam &amp; Putih", dressP:"Hitam klasik, putih bersih, atau keduanya. Biarkan nuansa emas jadi milik ruangan.",
-      giftEyebrow:"Permainan kecil", giftTitle:"Tidak perlu kado <i>untukku</i>",
-      giftLead:"Kehadiranmu sudah jadi hadiah terindah. Sebagai gantinya, kita tukar kado: bawa satu kado terbungkus, dan semua tamu pulang membawa kejutan.",
-      s1:"Bawa satu kado terbungkus", s2:"Taruh di meja kado", s3:"Pulang membawa kejutan",
-      rsvpEyebrow:"Mohon konfirmasi paling lambat 2 Januari 2027", rsvpTitle:"Jadi, kamu <i>datang?</i>",
-      fName:"Nama", phName:"Nama lengkap", errName:"Tulis namamu ya, supaya aku tahu siapa yang datang.", fPhone:"Nomor WhatsApp",
-      fAtt:"Jawabanmu", yesB:"Ya, aku datang", yesS:"Simpankan satu kursi", noB:"Maaf, aku tidak bisa", noS:"Merayakan dari jauh", errAtt:"Pilih salah satu ya.",
+      cdEyebrow:"Menuju hari H", cdTitle:"Sebentar <i>lagi</i>", days:"Hari", hours:"Jam", mins:"Menit", secs:"Detik",
+      dressEyebrow:"Dress code", dressName:"Nuansa merah anggur", dressP:"Burgundy, marun, merah anggur, atau plum, pilih yang paling kalian suka. Warna putih biar untukku saja ya.",
+      giftEyebrow:"Soal kado", giftTitle:"Tidak perlu kado <i>untukku</i>",
+      giftLead:"Kehadiran kalian sudah lebih dari cukup. Kalau ingin membawa sesuatu, kita tukar kado saja. Bawa satu kado terbungkus, dan pulangnya kalian akan membawa kado dari tamu lain.",
+      giftNote:"Cukup serahkan saat tiba.",
+      rsvpEyebrow:"Mohon konfirmasi paling lambat 2 Januari 2027", rsvpTitle:"Jadi, datang <i>ya?</i>",
+      fName:"Nama", phName:"Nama lengkap", errName:"Tulis namanya ya, supaya aku tahu siapa yang datang.", fPhone:"Nomor WhatsApp",
+      fAtt:"Jawaban", yesB:"Ya, aku datang", yesS:"Pasti hadir", noB:"Maaf, tidak bisa", noS:"Kirim doa dari jauh", errAtt:"Pilih salah satu ya.",
       gLegend:"Jumlah tamu, termasuk kamu", gLegendMax:"Jumlah tamu, termasuk kamu (maks. {m})", person:"orang", people:"orang",
       fDiet:"Pantangan makanan atau alergi", phDiet:"mis. vegetarian, tanpa seafood (opsional)",
-      fWish:"Ucapan untukku", phWish:"Doa ulang tahun, kenangan favorit kita, atau beberapa kata manis…",
-      send:"Kirim jawabanku", sending:"Mengirim…", note:"Jawabanmu langsung sampai padaku.", fail:"Jawabanmu belum terkirim. Cek koneksi internet lalu coba lagi.",
+      fWish:"Pesan kecil untukku", phWish:"Doa, kenangan kita, atau apa saja yang ingin disampaikan…",
+      send:"Kirim jawaban", sending:"Mengirim…", note:"Jawabanmu langsung sampai padaku.", fail:"Jawaban belum terkirim. Cek koneksi internet lalu coba lagi.",
       received:"Jawaban diterima", again:"Ubah atau kirim jawaban lain",
       tYes:"Sampai jumpa, <i>{n}</i>", tNo:"Terima kasih, <i>{n}</i>",
-      mYes:"Kursimu sudah kusimpan. Senang sekali kamu bisa datang. Sampai jumpa tanggal sembilan.",
-      mNo:"Aku akan merindukanmu, tapi rasa sayangmu tetap sampai. Terima kasih sudah mengabari.",
+      mYes:"Senang sekali kamu bisa datang. Sampai jumpa tanggal sembilan nanti.",
+      mNo:"Aku pasti merindukanmu, tapi terima kasih sudah mengabari. Doa dan sayangmu tetap sampai.",
       ty:"Terima kasih",
-      tyMsg:"untuk setiap tawa, setiap makan malam, dan setiap tahun kamu menjadi bagian dari hidupku. Aku tidak sabar bertemu denganmu tanggal sembilan, merayakan tujuh puluh bersama orang-orang yang membuatnya begitu indah.",
-      rDate:"Tanggal", rDateV:"Sab, 9 Jan 2027", rTime:"Waktu", rPlace:"Tempat", toRsvp:"Balas undanganku", finB:"Sampai jumpa",
+      tyMsg:"sudah menjadi bagian dari tujuh puluh tahunku. Setiap makan malam, setiap telepon, setiap tawa di sepanjang jalan. Aku tidak sabar bertemu kalian semua tanggal sembilan nanti.",
+      rDate:"Tanggal", rDateV:"Sab, 9 Jan 2027", rTime:"Waktu", rPlace:"Tempat", toRsvp:"Balas undangan", finB:"Sampai jumpa",
       sheetSub:"Sabtu, 9 Januari 2027 · 11.30 – 15.00 WIB", gcalS:"Langsung terbuka dengan detail lengkap",
       icsB:"Apple / Outlook / lainnya", icsS:"Unduh file kalender beserta pengingat", close:"Tutup"
     }
@@ -711,10 +732,7 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
     document.documentElement.lang = LANG;
     document.querySelectorAll("[data-t]").forEach(function(el){ el.innerHTML = t(el.getAttribute("data-t")); });
     document.querySelectorAll("[data-tp]").forEach(function(el){ el.placeholder = t(el.getAttribute("data-tp")); });
-    $("dearName").textContent = guestName || t("dearDefault");
-    $("salut").textContent = t("salut").replace("{n}", guestName || (LANG==="id"?"kamu":"you"));
-    if(!guestName && LANG==="en") $("salut").textContent="Dear friend,";
-    if(!guestName && LANG==="id") $("salut").textContent="Untuk sahabatku tersayang,";
+    if(guestName) $("dearName").textContent = guestName; else $("dearName").innerHTML = t("dearDefault");
     $("gLegend").textContent = MAX!==6 ? t("gLegendMax").replace("{m}",MAX) : t("gLegend");
     document.querySelectorAll(".lang button").forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.lang===LANG?"true":"false"); });
     renderG();
@@ -727,8 +745,8 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
   });
 
   function gcal(){
-    var en = "Wieke turns seventy.\nSaturday, 9 January 2027, 11.30 to 15.00 WIB. Please arrive on time.\nDress code: Black & White\nBring one wrapped gift for the gift exchange.";
-    var id = "Wieke genap tujuh puluh.\nSabtu, 9 Januari 2027, pukul 11.30 sampai 15.00 WIB. Mohon datang tepat waktu.\nDress code: Hitam & Putih\nBawa satu kado terbungkus untuk tukar kado.";
+    var en = "Wieke turns seventy.\nSaturday, 9 January 2027, 11.30 to 15.00 WIB. Please arrive on time.\nDress code: shades of wine (burgundy, maroon, plum)\nBring one wrapped gift for the gift exchange.";
+    var id = "Wieke genap tujuh puluh.\nSabtu, 9 Januari 2027, pukul 11.30 sampai 15.00 WIB. Mohon datang tepat waktu.\nDress code: nuansa merah anggur (burgundy, marun, plum)\nBawa satu kado terbungkus untuk tukar kado.";
     return "https://calendar.google.com/calendar/render?action=TEMPLATE"
       + "&text=" + encodeURIComponent(LANG==="id" ? "Ulang Tahun ke-70 Wieke Schmitt" : "Wieke Schmitt's 70th Birthday")
       + "&dates=20270109T043000Z/20270109T080000Z"
