@@ -7,7 +7,15 @@
 <meta name="description" content="Will you be my guest? Wieke Schmitt turns seventy. Saturday, 9 January 2027, 11.30 to 15.00 WIB, Lobby Lounge, Sheraton Grand Jakarta Gandaria City.">
 <meta property="og:title" content="Wieke Schmitt · Will you be my guest?">
 <meta property="og:description" content="Saturday, 9 January 2027 · 11.30 – 15.00 WIB · Lobby Lounge, Sheraton Grand Jakarta Gandaria City">
-<meta property="og:image" content="assets/wieke-sm.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wieke70.pplx.app/">
+<meta property="og:site_name" content="Wieke Schmitt · Seventy">
+<meta property="og:image" content="https://wieke70.pplx.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wieke70.pplx.app/assets/og.jpg">
+<meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#2a1a12">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a1a12'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='30' fill='%23d9b77a'%3E70%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -223,6 +231,33 @@ form{margin-top:36px;text-align:left}
 .thanks .h2{margin-top:10px}
 .thanks .wish-echo{margin:26px auto 0;max-width:360px;font-family:var(--serif);font-style:italic;font-size:21px;line-height:1.45;color:var(--mocha);padding:22px 10px;border-top:1px solid rgba(184,144,79,.4);border-bottom:1px solid rgba(184,144,79,.4)}
 .thanks .again{margin-top:24px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-soft);text-decoration:underline;text-underline-offset:5px}
+
+
+/* ---------- v6: reply letter, wall of notes ---------- */
+.thanks .rl{margin:26px auto 0;max-width:380px;background:#fffdf8;border:1px solid rgba(184,144,79,.45);box-shadow:0 22px 34px -20px rgba(45,22,12,.45);padding:30px 26px 24px;position:relative;font-family:var(--serif);font-size:21px;line-height:1.5;color:var(--ink);text-align:left}
+.thanks .rl:before{content:"";position:absolute;inset:6px;border:1px solid rgba(110,29,43,.18);pointer-events:none}
+.thanks .rl .lt-to{font-style:italic;color:var(--wine);font-size:23px;margin-bottom:8px}
+.thanks .rl .lt-from{margin-top:14px;font-style:italic;color:var(--ink-soft);font-size:17px}
+.thanks .rl .lt-sig{font-style:italic;font-size:38px;line-height:1;color:var(--wine);margin-top:4px}
+.thanks .rl .lt-meta{margin-top:18px;padding-top:14px;border-top:1px solid rgba(184,144,79,.35);font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--mocha);line-height:1.8}
+.share{display:flex;align-items:center;gap:10px;margin:-8px 0 26px;font-size:13px;color:var(--ink-soft);cursor:pointer;text-align:left}
+.share input{accent-color:var(--wine);width:16px;height:16px;flex:none}
+.wall{background:linear-gradient(180deg,var(--cream),var(--ivory))}
+.wall .eyebrow{color:var(--wine)}
+.wall .h2 i{color:var(--wine)}
+.wall-sub{font-family:var(--serif);font-size:20px;line-height:1.45;color:var(--ink-soft);max-width:340px;margin:16px auto 0}
+.wall-list{margin:38px auto 0;display:flex;flex-direction:column;gap:20px;max-width:380px}
+.wcard{background:#fffdf8;border:1px solid rgba(110,29,43,.14);border-top:3px solid var(--wine);box-shadow:0 18px 30px -20px rgba(45,22,12,.5);padding:22px 22px 18px;text-align:left;position:relative}
+.wcard.new{animation:rise .8s var(--ease) both}
+.wcard:nth-child(odd){transform:rotate(-.8deg)}.wcard:nth-child(even){transform:rotate(.7deg)}
+.wcard p{font-family:var(--serif);font-style:italic;font-size:20px;line-height:1.45;color:var(--ink);white-space:pre-line;overflow-wrap:anywhere}
+.wcard b{display:block;margin-top:12px;font-family:var(--sans);font-weight:400;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--wine)}
+.wcard b:before{content:"";display:inline-block;width:18px;height:1px;background:var(--gold);vertical-align:middle;margin-right:10px}
+.wall-empty{margin-top:34px;font-family:var(--serif);font-style:italic;font-size:21px;color:var(--mocha)}
+.wall-form{margin-top:44px;padding-top:34px;border-top:1px solid rgba(184,144,79,.4)}
+.wall-form .field textarea{min-height:90px}
+.ps{margin-top:26px;font-family:var(--serif);font-style:italic;font-size:19px;color:var(--gold-hi)}
+.ty-to{font-family:var(--sans);font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold-hi);margin-bottom:14px}
 
 /* footer */
 footer{padding:84px 28px 64px;text-align:center;background:var(--espresso);color:var(--latte)}
@@ -654,6 +689,7 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
             <label for="wish" data-t="fWish">A wish for me</label>
             <textarea id="wish" name="wish" maxlength="600" data-tp="phWish" placeholder="A birthday wish, a favourite memory of us, or a few kind words…"></textarea>
           </div>
+          <label class="share" id="shareRow"><input type="checkbox" id="shareWish" checked><span data-t="shareWish">Show my note on the wall of notes below</span></label>
           <button class="btn btn-gold submit" type="submit" id="submitBtn" data-t="send">Send my reply</button>
           <p class="note" id="note" data-t="note">Your reply comes straight to me.</p>
         </form>
@@ -661,7 +697,7 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
         <div class="thanks" id="thanks" aria-live="polite">
           <div class="eyebrow" style="color:var(--gold-deep)" data-t="received">Reply received</div>
           <h2 class="h2" id="thanksTitle">Thank you</h2>
-          <p class="lead muted" id="thanksMsg" style="margin-top:14px"></p>
+          <div class="rl" id="thanksMsg"></div>
           <div class="wish-echo" id="wishEcho" hidden></div>
           <div class="actions" id="thanksActions" style="margin-top:28px"></div>
           <button class="again" id="againBtn" type="button" data-t="again">Edit or send another reply</button>
@@ -669,13 +705,32 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
       </div>
     </section>
 
+    <!-- WALL OF NOTES -->
+    <section class="wall center grain" id="wall">
+      <div class="wrap">
+        <div class="eyebrow rv" data-t="wallEyebrow">From you, to me</div>
+        <h2 class="h2 rv d1" data-t="wallTitle">Notes for <i>Wieke</i></h2>
+        <p class="wall-sub rv" data-t="wallSub">Every note you leave shows up here for everyone to read. I’ll be reading each one :)</p>
+        <div class="wall-list" id="wallList" aria-live="polite"></div>
+        <p class="wall-empty" id="wallEmpty" data-t="wallEmpty">No notes yet. Be the first :)</p>
+        <form class="wall-form" id="wallForm" novalidate>
+          <div class="field"><label for="wName" data-t="wFormName">Your name</label><input id="wName" type="text" maxlength="40" autocomplete="name"></div>
+          <div class="field"><label for="wMsg" data-t="wFormMsg">Your note</label><textarea id="wMsg" maxlength="400" data-tp="phWall" placeholder="A wish, a memory, a few kind words…"></textarea></div>
+          <button class="btn btn-gold submit" type="submit" id="wSend" data-t="wSend">Post my note</button>
+          <p class="note" id="wNote"></p>
+        </form>
+      </div>
+    </section>
+
     <!-- CLOSING -->
     <section class="closing center grain">
       <div class="wrap">
         <div class="mini rv"><img src="assets/wieke-sm.jpg" alt="Wieke Schmitt"></div>
+        <div class="ty-to rv" id="tyTo" hidden></div>
         <h2 class="ty foil rv d1" data-t="ty">Thank you</h2>
         <p class="msg rv d2" data-t="tyMsg">for every laugh, every dinner and every year you’ve been part of my life. I can’t wait to see you on the ninth, and to celebrate seventy with the people who made it so wonderful.</p>
         <div class="sig2 foil rv">Wieke</div>
+        <p class="ps rv" data-t="ps">P.S. Leave the white to me :)</p>
         <div class="recap rv">
           <div><small data-t="rDate">Date</small><b data-t="rDateV">Sat, 9 Jan 2027</b></div>
           <div><small data-t="rTime">Time</small><b>11.30 – 15.00</b></div>
@@ -720,6 +775,11 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
   /* ---------- i18n ---------- */
   var T = {
     en:{
+      shareWish:"Show my note on the wall of notes below", ps:"P.S. Leave the white to me :)", salutTo:"Dear {n},", tyTo:"For {n}",
+      wallEyebrow:"From you, to me", wallTitle:"Notes for <i>Wieke</i>", wallSub:"Every note you leave shows up here for everyone to read. I’ll be reading each one :)",
+      wallEmpty:"No notes yet. Be the first :)", wFormName:"Your name", wFormMsg:"Your note", phWall:"A wish, a memory, a few kind words…", wSend:"Post my note",
+      wDone:"Posted. Thank you :)", wErr:"Please add your name and a note.", toWall:"Read the notes",
+      lYesTo:"Dear {n},", lYes:"You just made my day. Your seat is saved, and I can’t wait to hug you on the ninth. Come on time, come hungry, and wear something the colour of wine :)", lNo:"I’ll miss you, but thank you so much for telling me. It means a lot. I’ll be thinking of you on the ninth, and I’ll save you a slice of cake :)", lFrom:"With love,", lGuests:"{g} at the table",
       musicOn:"Pause music", musicOff:"Play music",
       stEyebrow:"My story", stTitle:"Me, and the road <i>so far</i>",
       ch1:"Where it began", ch1p:"Long before most of you knew me. Yes, that really is me, and yes, I still miss that hair :)",
@@ -770,6 +830,11 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
       icsB:"Apple / Outlook / other", icsS:"Download the calendar file with reminders", close:"Close"
     },
     id:{
+      shareWish:"Tampilkan ucapanku di dinding ucapan di bawah", ps:"P.S. Putihnya buat aku ya :)", salutTo:"Untuk {n},", tyTo:"Untuk {n}",
+      wallEyebrow:"Dari kalian, untukku", wallTitle:"Ucapan untuk <i>Wieke</i>", wallSub:"Setiap ucapan yang kalian tulis muncul di sini dan bisa dibaca semua orang. Aku bakal baca satu-satu :)",
+      wallEmpty:"Belum ada ucapan. Jadi yang pertama ya :)", wFormName:"Nama", wFormMsg:"Ucapanmu", phWall:"Doa, kenangan, atau apa saja…", wSend:"Kirim ucapan",
+      wDone:"Sudah terkirim. Terima kasih ya :)", wErr:"Isi nama dan ucapannya dulu ya.", toWall:"Baca ucapan yang lain",
+      lYesTo:"{n},", lYes:"Kamu bikin hariku jadi lebih indah. Kursimu sudah kusiapkan, dan aku nggak sabar peluk kamu tanggal sembilan nanti. Datang tepat waktu dan dalam keadaan lapar ya, jangan lupa pakai warna merah anggur :)", lNo:"Aku bakal kangen kamu, tapi makasih banget sudah ngabarin. Tanggal sembilan nanti aku pasti mikirin kamu, dan kuenya kusisihkan sepotong :)", lFrom:"Dengan sayang,", lGuests:"{g} orang di meja kita",
       musicOn:"Jeda musik", musicOff:"Putar musik",
       stEyebrow:"Ceritaku", stTitle:"Aku dan <i>jalan hidupku</i>",
       ch1:"Awal mula", ch1p:"Jauh sebelum kalian kenal aku. Iya, ini beneran aku, dan iya, aku masih kangen rambut yang itu :)",
@@ -822,7 +887,7 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
   };
   var params = new URLSearchParams(location.search);
   var LANG = "en";
-  if(params.get("lang")==="id"||params.get("lang")==="en") LANG=params.get("lang");
+  if(params.get("lang")==="id"||params.get("lang")==="en") LANG=params.get("lang"); else if(/^id/i.test(navigator.language||"")) LANG="id";
   var guestName = (params.get("to")||"").replace(/[<>]/g,"").slice(0,60).trim();
   function t(k){return (T[LANG][k]!==undefined?T[LANG][k]:T.en[k])}
   function esc(s){return s.replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
@@ -834,6 +899,8 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
     document.querySelectorAll("[data-t]").forEach(function(el){ el.innerHTML = t(el.getAttribute("data-t")); });
     document.querySelectorAll("[data-tp]").forEach(function(el){ el.placeholder = t(el.getAttribute("data-tp")); });
     if(guestName) $("dearName").textContent = guestName; else $("dearName").innerHTML = t("dearDefault");
+    if(guestName){ var sl=document.querySelector('[data-t="salut"]'); if(sl) sl.textContent=t("salutTo").replace("{n}",guestName); var tt=$("tyTo"); tt.hidden=false; tt.textContent=t("tyTo").replace("{n}",guestName); }
+    wallRender();
     $("gLegend").textContent = MAX!==6 ? t("gLegendMax").replace("{m}",MAX) : t("gLegend");
     document.querySelectorAll(".lang button").forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.lang===LANG?"true":"false"); });
     renderG();
@@ -961,24 +1028,78 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
     return f;
   }
   function renderThanks(name,coming){
-    var f=esc(firstName(name));
+    var f=esc(firstName(name)), g=(lastDone&&lastDone.guests)||1;
     $("thanksTitle").innerHTML = t(coming?"tYes":"tNo").replace("{n}",f);
-    $("thanksMsg").textContent = t(coming?"mYes":"mNo");
-    $("thanksActions").innerHTML = coming ? '<button class="btn btn-dark" type="button" id="thanksSave">'+t("save")+'</button>' : "";
+    $("thanksMsg").innerHTML = '<div class="lt-to">'+t("lYesTo").replace("{n}",f)+'</div>'+t(coming?"lYes":"lNo")
+      +'<div class="lt-from">'+t("lFrom")+'</div><div class="lt-sig">Wieke</div>'
+      +(coming?'<div class="lt-meta">'+t("sheetSub")+'<br>Lobby Lounge, Sheraton Gandaria City'+(g>1?'<br>'+t("lGuests").replace("{g}",g):'')+'</div>':'');
+    $("thanksActions").innerHTML = (coming ? '<button class="btn btn-dark" type="button" id="thanksSave">'+t("save")+'</button> ' : '')
+      +'<a class="btn btn-line" href="#wall" id="thanksWall" style="margin-top:12px">'+t("toWall")+'</a>';
     if(coming) $("thanksSave").onclick=openSheet;
   }
   function done(name,coming){
-    lastDone={name:name,coming:coming};
+    lastDone={name:name,coming:coming,guests:guests};
     $("rsvpForm").style.display="none";
     var th=$("thanks"); th.classList.add("show");
     renderThanks(name,coming);
     var w=$("wish").value.trim(), we=$("wishEcho");
     if(w){we.hidden=false;we.textContent="“"+w+"”";} else we.hidden=true;
+    if(w && $("shareWish").checked){ postWish(name.slice(0,40),w.slice(0,400)); addLocal(name.slice(0,40),w.slice(0,400)); }
     $("toRsvp").style.display="none";
     if(coming){ var r=th.getBoundingClientRect(); burst(140,innerWidth/2,Math.max(120,r.top)); }
     th.scrollIntoView({behavior:"smooth",block:"center"});
   }
   $("againBtn").onclick=function(){ lastDone=null; $("thanks").classList.remove("show"); $("rsvpForm").style.display=""; $("toRsvp").style.display=""; var b=$("submitBtn"); b.disabled=false; b.textContent=t("send"); };
+
+  /* ---------- Wall of notes ---------- */
+  var WISH_FORM = "https://docs.google.com/forms/d/e/1FAIpQLSctUv3SQgXhecfswpMyk6ijladHssKla_U8U-mmQMVKEgt21w/formResponse";
+  var WE = {name:"entry.15901934", msg:"entry.734129381"};
+  var WISH_SHEET = "";
+  var localW=[], remoteW=[];
+  function wallRender(){
+    var list=$("wallList"); if(!list) return; list.innerHTML="";
+    var seen={}, shown=0;
+    localW.concat(remoteW).forEach(function(w){
+      var k=w.n+"|"+w.m; if(seen[k]||shown>=80) return; seen[k]=1; shown++;
+      var c=document.createElement("div"); c.className="wcard";
+      var p=document.createElement("p"); p.textContent=w.m;
+      var b=document.createElement("b"); b.textContent=w.n;
+      c.appendChild(p); c.appendChild(b); list.appendChild(c);
+    });
+    $("wallEmpty").style.display = shown ? "none" : "";
+  }
+  function addLocal(n,m){ localW.unshift({n:n,m:m}); wallRender(); }
+  function postWish(n,m){
+    var b=new URLSearchParams(); b.append(WE.name,n); b.append(WE.msg,m);
+    return fetch(WISH_FORM,{method:"POST",mode:"no-cors",body:b});
+  }
+  function loadWall(){
+    if(!WISH_SHEET) return;
+    var cb="__wall"+Date.now(), sc=document.createElement("script");
+    window[cb]=function(r){
+      try{
+        var rows=(r&&r.table&&r.table.rows)||[], out=[];
+        rows.forEach(function(x){ var c=x.c||[]; var n=c[1]&&c[1].v, m=c[2]&&c[2].v; if(n&&m) out.push({n:String(n).slice(0,40),m:String(m).slice(0,400)}); });
+        remoteW=out.reverse(); wallRender();
+      }catch(e){}
+      delete window[cb]; sc.remove();
+    };
+    sc.onerror=function(){ delete window[cb]; sc.remove(); };
+    sc.src="https://docs.google.com/spreadsheets/d/"+WISH_SHEET+"/gviz/tq?gid=0&tqx=out:json;responseHandler:"+cb;
+    document.head.appendChild(sc);
+  }
+  $("wallForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    var n=$("wName").value.trim().slice(0,40), m=$("wMsg").value.trim().slice(0,400), note=$("wNote");
+    if(!n||!m){ note.textContent=t("wErr"); note.style.color="#9b3b2a"; return; }
+    var btn=$("wSend"); btn.disabled=true;
+    postWish(n,m).then(function(){
+      addLocal(n,m); $("wMsg").value=""; note.textContent=t("wDone"); note.style.color=""; btn.disabled=false;
+    }).catch(function(){ note.textContent=t("fail"); note.style.color="#9b3b2a"; btn.disabled=false; });
+  });
+  if(guestName) $("wName").value=guestName;
+  $("name").addEventListener("change",function(){ if(!$("wName").value) $("wName").value=$("name").value.trim().slice(0,40); });
+  loadWall(); setInterval(loadWall,90000);
 
   applyLang();
 })();
