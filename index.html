@@ -376,6 +376,8 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
 .pol.solo{position:relative;width:72%;margin:0 auto}
 .pol.solo.tall{width:62%}
 .r-2{transform:rotate(-2deg)} .r2{transform:rotate(2deg)}
+.col.duo{display:flex;gap:12px;justify-content:center;align-items:flex-start;padding:0 2px}
+.col.duo .pol{width:calc(50% - 6px)}
 .col.fam,.col.adv,.col.cel{width:100%}
 .col.fam{aspect-ratio:1/1.5}
 .fam .a{position:absolute;left:2%;top:0;width:62%;transform:rotate(-3deg);z-index:1}
@@ -486,19 +488,20 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
           <div class="no">I</div>
           <h3 data-t="ch1"></h3>
           <p data-t="ch1p"></p>
-          <div class="col "><figure class="pol solo r-2" style="--ar:3/4"><div class="im"><img src="assets/s1-young.jpg" alt="Wieke when she was young" style="object-position:50% 20%"></div><figcaption data-t="k1"></figcaption></figure></div>
+          <div class="col duo"><figure class="pol r-2" style="--ar:3/4"><div class="im"><img src="assets/s1-portrait.jpg" alt="Wieke as a young woman" style="object-position:50% 30%"></div><figcaption data-t="k13"></figcaption></figure><figure class="pol r2" style="--ar:3/4;margin-top:26px"><div class="im"><img src="assets/s1-young.jpg" alt="Wieke when she was young" style="object-position:50% 20%"></div><figcaption data-t="k1"></figcaption></figure></div>
         </div>
         <div class="chap rv">
           <div class="no">II</div>
           <h3 data-t="ch2"></h3>
           <p data-t="ch2p"></p>
-          <div class="col "><figure class="pol solo r2" style="--ar:4/5"><div class="im"><img src="assets/s2-love.jpg" alt="Wieke with her husband in Leinsweiler" style="object-position:50% 60%"></div><figcaption data-t="k2"></figcaption></figure></div>
+          <div class="col duo"><figure class="pol r-2" style="--ar:3/4"><div class="im"><img src="assets/s2-couple.jpg" alt="Wieke and her husband, young" style="object-position:50% 55%"></div><figcaption data-t="k14"></figcaption></figure><figure class="pol r2" style="--ar:3/4;margin-top:26px"><div class="im"><img src="assets/s2-love.jpg" alt="Wieke with her husband in Leinsweiler" style="object-position:50% 60%"></div><figcaption data-t="k2"></figcaption></figure></div>
         </div>
         <div class="chap rv">
           <div class="no">III</div>
           <h3 data-t="ch3"></h3>
           <p data-t="ch3p"></p>
           <div class="col fam"><figure class="pol a" style="--ar:3/4"><div class="im"><img src="assets/s3-family.jpg" alt="Wieke with her husband and sons" style="object-position:50% 45%"></div><figcaption data-t="k3"></figcaption></figure><figure class="pol b" style="--ar:3/4"><div class="im"><img src="assets/s3-son.jpg" alt="Wieke with her son" style="object-position:40% 80%"></div><figcaption data-t="k4"></figcaption></figure><figure class="pol c" style="--ar:1/1"><div class="im"><img src="assets/s3-masks.jpg" alt="Wieke with her son and daughter-in-law" style="object-position:50% 35%"></div><figcaption data-t="k5"></figcaption></figure></div>
+          <div class="col"><figure class="pol solo r2" style="--ar:4/5"><div class="im"><img src="assets/s3-sons.jpg" alt="Wieke with her two sons at a concert" style="object-position:50% 40%"></div><figcaption data-t="k15"></figcaption></figure></div>
         </div>
         <div class="chap rv">
           <div class="no">IV</div>
@@ -517,6 +520,7 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
           <h3 data-t="ch6"></h3>
           <p data-t="ch6p"></p>
           <div class="col cel"><figure class="pol a" style="--ar:3/4"><div class="im"><img src="assets/g3.jpg" alt="Wieke at dinner" style="object-position:50% 40%"></div><figcaption data-t="k10"></figcaption></figure><figure class="pol b" style="--ar:3/4"><div class="im"><img src="assets/g2.jpg" alt="Wieke blowing out a birthday candle" style="object-position:50% 45%"></div><figcaption data-t="k11"></figcaption></figure><figure class="pol c" style="--ar:3/4"><div class="im"><img src="assets/g4.jpg" alt="Wieke raising a glass" style="object-position:50% 25%"></div><figcaption data-t="k12"></figcaption></figure></div>
+          <div class="col"><figure class="pol solo r-2" style="--ar:4/5"><div class="im"><img src="assets/s6-roses.jpg" alt="Wieke behind a bouquet of red roses" style="object-position:50% 40%"></div><figcaption data-t="k16"></figcaption></figure></div>
         </div>
       </div>
     </section>
@@ -718,14 +722,14 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
     en:{
       musicOn:"Pause music", musicOff:"Play music",
       stEyebrow:"My story", stTitle:"Me, and the road <i>so far</i>",
-      ch1:"Where it began", ch1p:"Long before most of you knew me. I still miss that hair.",
-      ch2:"Love", ch2p:"My husband, and my partner in everything.",
-      ch3:"Family", ch3p:"My husband, my boys and me. And the family keeps growing, which is my favourite part.",
-      ch4:"Grandchildren", ch4p:"Then the grandchildren came along, and somehow my heart got even bigger.",
-      ch5:"Adventures", ch5p:"Motorbikes, mountains, a gondola in Venice. I’ve never been very good at sitting still.",
-      ch6:"Still celebrating", ch6p:"Good dinners, a nice glass of something, and one more candle every year. This year, I’d love you there for it.",
-      k1:"Me, once upon a time", k2:"Leinsweiler, autumn 2018", k3:"The four of us", k4:"Still my baby", k5:"Face mask night",
-      k6:"My grandchildren", k7:"Yes, that’s me", k8:"Venice", k9:"Up in the mountains", k10:"Dressed for dinner", k11:"Make a wish", k12:"Cheers",
+      ch1:"Where it began", ch1p:"Long before most of you knew me. Yes, that really is me, and yes, I still miss that hair :)",
+      ch2:"Love", ch2p:"My husband, my partner in everything. We look so young here, and somehow it still feels like yesterday :)",
+      ch3:"Family", ch3p:"My husband, my boys and me. They are my whole heart, and I still can’t believe how big they got :) The family keeps growing, which is my favourite part.",
+      ch4:"Grandchildren", ch4p:"Then the grandchildren came along, and somehow my heart got even bigger. Best surprise of my life :)",
+      ch5:"Adventures", ch5p:"Motorbikes, mountains, a gondola in Venice. Sitting still was never really my thing :)",
+      ch6:"Still celebrating", ch6p:"Good dinners, a nice glass of something, a bunch of roses now and then, and one more candle every year. This year I’d love to have you there for it :)",
+      k1:"Me, once upon a time :)", k13:"Hello, young me", k14:"Us, a long time ago", k15:"My two favourites :)", k16:"Just me and my roses :)", k2:"Leinsweiler, autumn 2018", k3:"The four of us", k4:"Still my baby", k5:"Face mask night",
+      k6:"My grandchildren", k7:"Yes, that’s me", k8:"Venice", k9:"Up in the mountains", k10:"Dressed for dinner", k11:"Make a wish", k12:"Cheers :)",
       coverEyebrow:"With love, from", dear:"Dear", dearDefault:"friends &amp; family",
       coverLine:"I’m turning seventy, and I’d love to celebrate it with you.", open:"Open the invitation",
       sideDate:"Saturday · 09 · 01 · 2027", sideLine:"Will you be my guest?",
@@ -768,14 +772,14 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
     id:{
       musicOn:"Jeda musik", musicOff:"Putar musik",
       stEyebrow:"Kisahku", stTitle:"Aku dan <i>perjalanan hidupku</i>",
-      ch1:"Awal mula", ch1p:"Jauh sebelum kebanyakan dari kalian mengenalku. Rambut itu masih kurindukan sampai sekarang.",
-      ch2:"Cinta", ch2p:"Suamiku, teman hidupku dalam segala hal.",
-      ch3:"Keluarga", ch3p:"Suamiku, anak-anakku, dan aku. Keluarga ini terus bertambah, dan itu bagian yang paling kusuka.",
-      ch4:"Cucu-cucu", ch4p:"Lalu cucu-cucu hadir, dan entah bagaimana hatiku jadi makin luas.",
-      ch5:"Petualangan", ch5p:"Motor besar, pegunungan, gondola di Venesia. Aku memang tidak pernah bisa diam.",
-      ch6:"Masih terus merayakan", ch6p:"Makan malam enak, segelas minuman istimewa, dan satu lilin lagi setiap tahun. Tahun ini, aku ingin kalian ikut merayakannya.",
-      k1:"Aku, dulu kala", k2:"Leinsweiler, musim gugur 2018", k3:"Kami berempat", k4:"Tetap bayiku", k5:"Malam maskeran",
-      k6:"Cucu-cucuku", k7:"Ya, itu aku", k8:"Venesia", k9:"Di atas pegunungan", k10:"Makan malam cantik", k11:"Ucapkan permohonan", k12:"Bersulang",
+      ch1:"Awal mula", ch1p:"Jauh sebelum kebanyakan dari kalian mengenalku. Iya, itu betulan aku, dan iya, aku masih kangen rambut itu :)",
+      ch2:"Cinta", ch2p:"Suamiku, teman hidupku dalam segala hal. Di foto ini kami masih muda sekali, tapi rasanya seperti baru kemarin :)",
+      ch3:"Keluarga", ch3p:"Suamiku, anak-anakku, dan aku. Mereka seluruh hatiku, dan aku masih tidak percaya mereka sudah sebesar ini :) Keluarga ini terus bertambah, dan itu bagian yang paling kusuka.",
+      ch4:"Cucu-cucu", ch4p:"Lalu cucu-cucu hadir, dan entah bagaimana hatiku jadi makin luas. Kejutan terindah dalam hidupku :)",
+      ch5:"Petualangan", ch5p:"Motor besar, pegunungan, gondola di Venesia. Diam di satu tempat memang bukan gayaku :)",
+      ch6:"Masih terus merayakan", ch6p:"Makan malam enak, segelas minuman istimewa, sesekali sebuket mawar, dan satu lilin lagi setiap tahun. Tahun ini, aku ingin kalian ikut merayakannya :)",
+      k1:"Aku, dulu kala :)", k13:"Halo, aku yang dulu", k14:"Kami, dulu sekali", k15:"Dua kesayanganku :)", k16:"Aku dan mawar-mawarku :)", k2:"Leinsweiler, musim gugur 2018", k3:"Kami berempat", k4:"Tetap bayiku", k5:"Malam maskeran",
+      k6:"Cucu-cucuku", k7:"Ya, itu aku", k8:"Venesia", k9:"Di atas pegunungan", k10:"Makan malam cantik", k11:"Ucapkan permohonan", k12:"Bersulang :)",
       coverEyebrow:"Dengan cinta, dari", dear:"Untuk", dearDefault:"keluarga &amp; sahabat tersayang",
       coverLine:"Aku genap tujuh puluh tahun, dan ingin sekali merayakannya bersama kalian.", open:"Buka undangan",
       sideDate:"Sabtu · 09 · 01 · 2027", sideLine:"Maukah kalian jadi tamuku?",
