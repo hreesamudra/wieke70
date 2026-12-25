@@ -483,7 +483,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>
       <span data-t="open">Buka undangan</span>
     </button>
-    <p class="cover-due">Mohon isi konfirmasi kehadiran<b>paling lambat 2 Januari 2027</b></p>
+    <p class="cover-due">Isi RSVP dulu, ya<b>paling lambat 2 Januari 2027</b></p>
   </div>
 </div>
 
@@ -605,7 +605,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
         <div class="info">
           <div class="info-item rv">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></div>
-            <div><h3>11.30 – 15.00 WIB</h3><p data-t="timeP">Makan siang dan tiup lilin kue ulang tahun.</p></div>
+            <div><h3>11.30 – 15.00 WIB</h3><p data-t="timeP">Makan siang bareng, lalu tiup lilin.</p></div>
           </div>
           <div class="info-item rv">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
@@ -663,7 +663,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
           <div class="eyebrow" data-t="myEyebrow">Kalau aku?</div>
           <div class="lead" data-t="myName">Aku akan pakai maroon</div>
           <img class="look" src="assets/dress-gown.jpg" width="864" height="1102" loading="lazy" alt="Ilustrasi gaun pesta panjang berlengan warna merah marun">
-          <p data-t="myP">Jadi merah marunnya buat aku saja, ya :)</p>
+          <p data-t="myP">Biar aku sendiri yang maroon, ya :)</p>
         </div>
       </div>
     </section>
@@ -697,10 +697,10 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
     <!-- RSVP -->
     <section class="rsvp ivory center grain" id="rsvp">
       <div class="wrap">
-        <div class="eyebrow rv" data-t="rsvpEyebrow">Konfirmasi kehadiran</div>
+        <div class="eyebrow rv" data-t="rsvpEyebrow">RSVP</div>
         <h2 class="h2 rv d1" data-t="rsvpTitle">Jadi, bisa <i>datang?</i></h2>
         <div class="rule rv"><svg viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="currentColor"/></svg></div>
-        <div class="due rv"><span>Mohon diisi paling lambat</span><strong>Sabtu, 2 Januari 2027</strong><em id="dueLeft"></em></div>
+        <div class="due rv"><span>Ditunggu paling lambat</span><strong>Sabtu, 2 Januari 2027</strong><em id="dueLeft"></em></div>
 
         <form id="rsvpForm" novalidate>
           <div class="field" id="f-name">
@@ -709,7 +709,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
             <div class="err" data-t="errName">Namanya diisi dulu ya, supaya aku tahu siapa yang datang.</div>
           </div>
           <div class="field" id="f-att">
-            <span class="legend" id="attLegend" data-t="fAtt">Kehadiran</span>
+            <span class="legend" id="attLegend" data-t="fAtt">Bisa datang?</span>
             <div class="choices" role="radiogroup" aria-labelledby="attLegend">
               <label class="choice"><input type="radio" name="att" value="Hadir"><span><b data-t="yesB">Insyaallah datang</b><small data-t="yesS">Tunggu aku ya</small></span></label>
               <label class="choice"><input type="radio" name="att" value="Tidak bisa hadir"><span><b data-t="noB">Maaf, belum bisa</b><small data-t="noS">Kirim doa dari jauh</small></span></label>
@@ -745,7 +745,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
         </form>
 
         <div class="thanks" id="thanks" aria-live="polite">
-          <div class="eyebrow" style="color:var(--gold-deep)" data-t="received">Jawaban sudah diterima</div>
+          <div class="eyebrow" style="color:var(--gold-deep)" data-t="received">Jawabanmu sudah masuk</div>
           <h2 class="h2" id="thanksTitle">Terima kasih</h2>
           <div class="rl" id="thanksMsg"></div>
           <div class="wish-echo" id="wishEcho" hidden></div>
@@ -778,9 +778,8 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
         <div class="mini rv"><img src="assets/wieke-sm.jpg" alt="Wieke Schmitt"></div>
         <div class="ty-to rv" id="tyTo" hidden></div>
         <h2 class="ty foil rv d1" data-t="ty">Terima kasih</h2>
-        <p class="msg rv d2" data-t="tyMsg">sudah jadi bagian dari tujuh puluh tahun hidupku. Untuk setiap makan bersama, setiap telepon, dan setiap tawa. Sampai ketemu tanggal sembilan, ya.</p>
+        <p class="msg rv d2" data-t="tyMsg">sudah jadi bagian dari tujuh puluh tahun hidupku. Untuk setiap makan bersama, setiap telepon, dan setiap tawa. Sampai berjumpa tanggal sembilan, ya.</p>
         <div class="sig2 foil rv">Wieke</div>
-        <p class="ps rv" data-t="ps">Oh ya, merah marunnya buat aku, ya :)</p>
         <div class="recap rv">
           <div><small data-t="rDate">Tanggal</small><b data-t="rDateV">Sab, 9 Jan 2027</b></div>
           <div><small data-t="rTime">Waktu</small><b>11.30 – 15.00</b></div>
@@ -788,9 +787,9 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
         </div>
         <div class="actions rv">
           <button class="btn btn-gold" type="button" id="saveBtn2"><span data-t="save">Simpan tanggal</span></button>
-          <a class="btn btn-line" href="#rsvp" id="toRsvp"><span data-t="toRsvp">Konfirmasi kehadiran</span></a>
+          <a class="btn btn-line" href="#rsvp" id="toRsvp"><span data-t="toRsvp">Isi RSVP</span></a>
         </div>
-        <div class="fin"><b data-t="finB">Sampai ketemu</b>Jakarta · 09 · 01 · 2027</div>
+        <div class="fin"><b data-t="finB">Sampai berjumpa</b>Jakarta · 09 · 01 · 2027</div>
       </div>
     </section>
   </main>
@@ -816,7 +815,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
 </div>
 
 <aside class="remind" id="remind" aria-label="Pengingat RSVP">
-  <p><b>Mohon isi RSVP, ya</b>Paling lambat 2 Januari 2027</p>
+  <p><b>Isi RSVP dulu, yuk</b>Paling lambat 2 Januari 2027</p>
   <a href="#rsvp">Isi sekarang</a>
 </aside>
 <script>
@@ -880,7 +879,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       sat:"Sabtu",
       jan:"Januari",
       tapCal:"Ketuk untuk simpan di kalender",
-      timeP:"Makan siang dan tiup lilin kue ulang tahun.",
+      timeP:"Makan siang bareng, lalu tiup lilin.",
       ontime:"<b>Datang tepat waktu, ya.</b> Acaranya mulai pukul 11.30 dan selesai pukul 15.00. Sayang kalau ada momen yang terlewat.",
       routeH:"Kalau naik mobil",
       r1:"Lewat <b>Tol JORR</b>, keluar di <b>Pondok Pinang</b>",
@@ -900,17 +899,17 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       dressP:"No need to copy the outfits above. Wear any style you like, as long as it's in these shades.",
       myEyebrow:"Kalau aku?",
       myName:"Aku akan pakai maroon",
-      myP:"Jadi merah marunnya buat aku saja, ya :)",
+      myP:"Biar aku sendiri yang maroon, ya :)",
       giftEyebrow:"Soal kado",
       giftTitle:"Nggak usah repot <i>bawa kado</i>",
       giftLead:"Kalian datang saja aku sudah bahagia :)",
-      rsvpEyebrow:"Konfirmasi kehadiran",
+      rsvpEyebrow:"RSVP",
       rsvpTitle:"Jadi, bisa <i>datang?</i>",
       fName:"Nama",
       phName:"Nama lengkap",
       errName:"Namanya diisi dulu ya, supaya aku tahu siapa yang datang.",
       fPhone:"Nomor WhatsApp",
-      fAtt:"Kehadiran",
+      fAtt:"Bisa datang?",
       yesB:"Insyaallah datang",
       yesS:"Tunggu aku ya",
       noB:"Maaf, belum bisa",
@@ -929,12 +928,12 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       sending:"Sedang dikirim…",
       note:"Jawabannya langsung sampai ke aku. Kalau mau tanya-tanya, WA aku saja ya :)",
       fail:"Belum terkirim. Coba cek internetnya, lalu kirim lagi ya.",
-      received:"Jawaban sudah diterima",
+      received:"Jawabanmu sudah masuk",
       again:"Ubah atau kirim jawaban lain",
-      tYes:"Sampai ketemu, <i>{n}</i>",
+      tYes:"Sampai berjumpa, <i>{n}</i>",
       tNo:"Terima kasih, <i>{n}</i>",
       lYesTo:"{n} tersayang,",
-      lYes:"Senang sekali dengarnya. Tempatnya sudah aku siapkan, dan aku nggak sabar mau peluk. Datang tepat waktu dan perutnya dikosongkan dulu ya. Jangan lupa baju putih hangatnya :)",
+      lYes:"Senang sekali dengarnya. Tempatmu sudah aku siapkan, nggak sabar mau peluk. Datang tepat waktu, ya, dan jangan lupa pakai putih :)",
       lNo:"Sayang sekali nggak bisa kumpul, tapi terima kasih sudah mengabari. Tanggal sembilan nanti aku pasti ingat, dan doanya tetap aku terima dengan senang hati :)",
       lFrom:"Peluk sayang,",
       lGuests:"Disiapkan untuk {g} orang",
@@ -951,15 +950,14 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       toWall:"Ke dinding ucapan",
       ty:"Terima kasih",
       tyTo:"Untuk {n}",
-      tyMsg:"sudah jadi bagian dari tujuh puluh tahun hidupku. Untuk setiap makan bersama, setiap telepon, dan setiap tawa. Sampai ketemu tanggal sembilan, ya.",
-      ps:"Oh ya, merah marunnya buat aku, ya :)",
+      tyMsg:"sudah jadi bagian dari tujuh puluh tahun hidupku. Untuk setiap makan bersama, setiap telepon, dan setiap tawa. Sampai berjumpa tanggal sembilan, ya.",
       salutTo:"{n} tersayang,",
       rDate:"Tanggal",
       rDateV:"Sab, 9 Jan 2027",
       rTime:"Waktu",
       rPlace:"Tempat",
-      toRsvp:"Konfirmasi kehadiran",
-      finB:"Sampai ketemu",
+      toRsvp:"Isi RSVP",
+      finB:"Sampai berjumpa",
       sheetSub:"Sabtu, 9 Januari 2027 · 11.30 – 15.00 WIB",
       gcalS:"Detailnya sudah terisi lengkap",
       icsB:"Apple / Outlook / lainnya",
