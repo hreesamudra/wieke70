@@ -189,8 +189,9 @@ section{position:relative;padding:96px 28px;overflow:hidden}
 .count b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(38px,11vw,52px);line-height:1;color:var(--ivory);font-variant-numeric:lining-nums tabular-nums}
 .count span{display:block;margin-top:8px;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--latte)}
 .dress{margin-top:48px}
-.swatches{display:flex;justify-content:center;gap:10px;margin-top:16px}
-.swatches i{width:34px;height:34px;border-radius:50%;box-shadow:0 0 0 1px rgba(216,183,122,.4),inset 0 0 0 1px rgba(255,255,255,.08)}
+.swatches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:380px;margin:24px auto 0;padding:0;list-style:none}
+.swatches li{font-family:var(--serif);font-size:15px;line-height:1.2;color:var(--ivory)}
+.swatches i{display:block;height:96px;margin-bottom:10px;border-radius:999px 999px 6px 6px}
 .dress p{margin-top:16px;font-size:14px;color:rgba(234,217,189,.75)}
 
 /* RSVP */
@@ -450,7 +451,6 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
 .dress{margin-top:0}
 .dress .eyebrow{color:var(--gold-hi)!important;font-size:13px}
 .dress .lead{font-size:30px}
-.swatches i{width:44px;height:44px}
 .dress p{font-size:17px;line-height:1.6;color:var(--ivory)}
 .cd-block{margin-top:56px;padding-top:44px;border-top:1px solid rgba(216,183,122,.25)}
 </style>
@@ -641,11 +641,11 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       <div class="wrap">
         <div class="dress rv">
           <div class="eyebrow" style="color:var(--latte)" data-t="dressEyebrow">Warna baju</div>
-          <div class="lead" style="color:var(--ivory);margin-top:8px" data-t="dressName">Nuansa merah anggur</div>
-          <div class="swatches" aria-hidden="true">
-            <i style="background:#7b1e2e"></i><i style="background:#5c1622"></i><i style="background:#8a2a3c"></i><i style="background:#5a2a45"></i>
-          </div>
-          <p data-t="dressP">Merah marun, burgundi, atau ungu plum, pilih saja yang paling disuka. Putihnya buat aku, ya.</p>
+          <div class="lead" style="color:var(--ivory);margin-top:8px" data-t="dressName">Putih yang hangat</div>
+          <ul class="swatches">
+            <li><i style="background:#f3eee2"></i>Broken white</li><li><i style="background:#ebe3d0"></i>Off-white</li><li><i style="background:#eedfbb"></i>Gading</li><li><i style="background:#dfcaa6"></i>Krem muda</li>
+          </ul>
+          <p data-t="dressP">Pilih yang sudah ada di lemari, nggak harus sama persis. Putih terang disimpan dulu, dan merah marun biar aku saja :)</p>
         </div>
         <div class="cd-block">
         <div class="eyebrow rv" style="color:var(--gold-hi)" data-t="cdEyebrow">Menghitung hari</div>
@@ -756,7 +756,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
         <h2 class="ty foil rv d1" data-t="ty">Terima kasih</h2>
         <p class="msg rv d2" data-t="tyMsg">sudah jadi bagian dari tujuh puluh tahun hidupku. Untuk setiap makan bersama, setiap telepon, dan setiap tawa. Sampai ketemu tanggal sembilan, ya.</p>
         <div class="sig2 foil rv">Wieke</div>
-        <p class="ps rv" data-t="ps">Oh ya, ingat, putihnya buat aku :)</p>
+        <p class="ps rv" data-t="ps">Oh ya, merah marunnya buat aku, ya :)</p>
         <div class="recap rv">
           <div><small data-t="rDate">Tanggal</small><b data-t="rDateV">Sab, 9 Jan 2027</b></div>
           <div><small data-t="rTime">Waktu</small><b>11.30 – 15.00</b></div>
@@ -872,8 +872,8 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       mins:"Menit",
       secs:"Detik",
       dressEyebrow:"Warna baju",
-      dressName:"Nuansa merah anggur",
-      dressP:"Merah marun, burgundi, atau ungu plum, pilih saja yang paling disuka. Putihnya buat aku, ya.",
+      dressName:"Putih yang hangat",
+      dressP:"Pilih yang sudah ada di lemari, nggak harus sama persis. Putih terang disimpan dulu, dan merah marun biar aku saja :)",
       giftEyebrow:"Soal kado",
       giftTitle:"Nggak usah repot <i>bawa kado</i>",
       giftLead:"Kalian datang saja aku sudah bahagia :)",
@@ -907,7 +907,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       tYes:"Sampai ketemu, <i>{n}</i>",
       tNo:"Terima kasih, <i>{n}</i>",
       lYesTo:"{n} tersayang,",
-      lYes:"Senang sekali dengarnya. Tempatnya sudah aku siapkan, dan aku nggak sabar mau peluk. Datang tepat waktu dan perutnya dikosongkan dulu ya. Jangan lupa baju merah anggurnya :)",
+      lYes:"Senang sekali dengarnya. Tempatnya sudah aku siapkan, dan aku nggak sabar mau peluk. Datang tepat waktu dan perutnya dikosongkan dulu ya. Jangan lupa baju putih hangatnya :)",
       lNo:"Sayang sekali nggak bisa kumpul, tapi terima kasih sudah mengabari. Tanggal sembilan nanti aku pasti ingat, dan doanya tetap aku terima dengan senang hati :)",
       lFrom:"Peluk sayang,",
       lGuests:"Disiapkan untuk {g} orang",
@@ -925,7 +925,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       ty:"Terima kasih",
       tyTo:"Untuk {n}",
       tyMsg:"sudah jadi bagian dari tujuh puluh tahun hidupku. Untuk setiap makan bersama, setiap telepon, dan setiap tawa. Sampai ketemu tanggal sembilan, ya.",
-      ps:"Oh ya, ingat, putihnya buat aku :)",
+      ps:"Oh ya, merah marunnya buat aku, ya :)",
       salutTo:"{n} tersayang,",
       rDate:"Tanggal",
       rDateV:"Sab, 9 Jan 2027",
@@ -966,7 +966,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
   }
 
   function gcal(){
-    var info = "Wieke genap tujuh puluh tahun.\nSabtu, 9 Januari 2027, pukul 11.30 sampai 15.00 WIB. Datang tepat waktu ya.\nWarna baju: nuansa merah anggur (marun, burgundi, plum)";
+    var info = "Wieke genap tujuh puluh tahun.\nSabtu, 9 Januari 2027, pukul 11.30 sampai 15.00 WIB. Datang tepat waktu ya.\nWarna baju: putih hangat (broken white, off-white, gading, atau krem muda)";
     return "https://calendar.google.com/calendar/render?action=TEMPLATE"
       + "&text=" + encodeURIComponent("Ulang Tahun ke-70 Wieke Schmitt")
       + "&dates=20270109T043000Z/20270109T080000Z"
