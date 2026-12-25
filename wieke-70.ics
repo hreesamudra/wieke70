@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Wieke Schmitt 70//EN
+PRODID:-//Wieke Schmitt 70//ID
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
@@ -8,20 +8,20 @@ UID:wieke-schmitt-70-20270109@invite
 DTSTAMP:20261216T220000Z
 DTSTART:20270109T043000Z
 DTEND:20270109T080000Z
-SUMMARY:Wieke Schmitt's 70th Birthday
-LOCATION:Lobby Lounge\, Sheraton Grand Jakarta Gandaria City Hotel\, Jl. Su
- ltan Iskandar Muda\, Kebayoran Lama\, Jakarta 12240
-DESCRIPTION:Wieke turns seventy. Saturday 9 January 2027\, 11.30–15.00 WI
- B. Please arrive on time. Dress code: shades of wine (burgundy\, maroon\, 
- plum). Bring one wrapped gift for the gift exchange.
+SUMMARY:Ulang Tahun ke-70 Wieke Schmitt
+LOCATION:Lobby Lounge\, Sheraton Grand Jakarta Gandaria City Hotel\, Jl. 
+ Sultan Iskandar Muda\, Kebayoran Lama\, Jakarta 12240
+DESCRIPTION:Wieke genap tujuh puluh tahun. Sabtu 9 Januari 2027\, 11.30
+ –15.00 WIB. Datang tepat waktu ya. Warna baju: nuansa merah anggur (ma
+ run\, burgundi\, plum). Bawa satu kado terbungkus untuk tukar kado.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Wieke's 70th Birthday tomorrow
+DESCRIPTION:Besok ulang tahun ke-70 Wieke
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Wieke's 70th Birthday in 2 hours
+DESCRIPTION:2 jam lagi ulang tahun ke-70 Wieke
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
