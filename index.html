@@ -428,6 +428,25 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
 .cel .b{position:absolute;right:0;top:3%;width:46%;transform:rotate(3deg);z-index:2}
 .cel .c{position:absolute;left:25%;top:52%;width:50%;transform:rotate(-1.5deg);z-index:3}
 
+
+.cover-due{margin:18px auto 0;font-family:var(--serif);font-size:18px;line-height:1.35;color:var(--sand)}
+.cover-due b{display:block;color:var(--gold-hi);font-weight:600}
+.due{margin:0 auto 34px;max-width:420px;padding:20px 18px;border:1px solid var(--wine-deep);outline:1px solid rgba(110,29,43,.3);outline-offset:4px;color:var(--wine-deep);font-family:var(--serif)}
+.due span{display:block;font-size:18px}
+.due strong{display:block;font-weight:600;font-size:28px;line-height:1.2;margin:4px 0}
+.due em{display:block;font-size:17px}
+.extra{margin:0 0 26px;text-align:left}
+.extra summary{cursor:pointer;list-style:none;font-family:var(--serif);font-size:18px;color:var(--wine-deep);text-align:center;padding:12px;border:1px dashed rgba(110,29,43,.4)}
+.extra summary::-webkit-details-marker{display:none}
+.extra[open] summary{margin-bottom:24px}
+.remind{position:fixed;z-index:40;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));max-width:460px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:11px 11px 11px 18px;border-radius:999px;background:#3f0f19;color:#f7f0e5;box-shadow:0 12px 30px rgba(34,21,14,.35);text-align:left;transform:translateY(160%);visibility:hidden;transition:transform .4s,visibility .4s}
+.remind.show{transform:none;visibility:visible}
+.remind p{flex:1;margin:0;font-family:var(--serif);font-size:16px;line-height:1.2}
+.remind p b{display:block;font-size:18px;font-weight:600}
+.remind a{flex:none;padding:13px 20px;border-radius:999px;background:#ecd29b;color:#2a1a12;font-size:14px;font-weight:600;text-decoration:none}
+body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
+@media (min-width:1024px){.remind{left:auto;right:90px;width:390px}body.reminding .music{bottom:calc(24px + env(safe-area-inset-bottom))}.remind{bottom:16px}}
+@media (max-height:780px){#cover .cover-inner{padding-top:8px;padding-bottom:8px}#cover .cover-photo{width:96px;height:124px;margin-bottom:12px}#cover .cover-name{font-size:38px;margin:8px 0 2px}#cover .cover-line{font-size:17px;margin-bottom:12px}#cover .cover-due{margin-top:12px;font-size:16px}}
 </style>
 </head>
 <body class="locked">
@@ -453,6 +472,7 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>
       <span data-t="open">Buka undangan</span>
     </button>
+    <p class="cover-due">Mohon isi konfirmasi kehadiran<b>paling lambat 2 Januari 2027</b></p>
   </div>
 </div>
 
@@ -646,19 +666,16 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
     <!-- RSVP -->
     <section class="rsvp ivory center grain" id="rsvp">
       <div class="wrap">
-        <div class="eyebrow rv" data-t="rsvpEyebrow">Paling lambat 2 Januari 2027</div>
+        <div class="eyebrow rv" data-t="rsvpEyebrow">Konfirmasi kehadiran</div>
         <h2 class="h2 rv d1" data-t="rsvpTitle">Jadi, bisa <i>datang?</i></h2>
         <div class="rule rv"><svg viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="currentColor"/></svg></div>
+        <div class="due rv"><span>Mohon diisi paling lambat</span><strong>Sabtu, 2 Januari 2027</strong><em id="dueLeft"></em></div>
 
         <form id="rsvpForm" novalidate>
           <div class="field" id="f-name">
             <label for="name" data-t="fName">Nama</label>
             <input id="name" name="name" type="text" autocomplete="name" data-tp="phName" placeholder="Nama lengkap" maxlength="80" required>
             <div class="err" data-t="errName">Namanya diisi dulu ya, supaya aku tahu siapa yang datang.</div>
-          </div>
-          <div class="field">
-            <label for="phone" data-t="fPhone">Nomor WhatsApp</label>
-            <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xx xxxx xxxx" maxlength="20">
           </div>
           <div class="field" id="f-att">
             <span class="legend" id="attLegend" data-t="fAtt">Kehadiran</span>
@@ -676,6 +693,12 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
               <button type="button" id="plus" aria-label="Tambah tamu">+</button>
             </div>
           </div>
+          <details class="extra">
+            <summary>Tambah pesan atau catatan (boleh dilewati)</summary>
+          <div class="field">
+            <label for="phone" data-t="fPhone">Nomor WhatsApp</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xx xxxx xxxx" maxlength="20">
+          </div>
           <div class="field guests-wrap" id="dietWrap">
             <label for="diet" data-t="fDiet">Ada pantangan makanan atau alergi?</label>
             <input id="diet" name="diet" type="text" data-tp="phDiet" placeholder="Misalnya tidak makan seafood" maxlength="120">
@@ -685,6 +708,7 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
             <textarea id="wish" name="wish" maxlength="600" data-tp="phWish" placeholder="Doa, kenangan kita, atau apa saja…"></textarea>
           </div>
           <label class="share" id="shareRow"><input type="checkbox" id="shareWish" checked><span data-t="shareWish">Boleh ditampilkan di dinding ucapan</span></label>
+          </details>
           <button class="btn btn-gold submit" type="submit" id="submitBtn" data-t="send">Kirim jawaban</button>
           <p class="note" id="note" data-t="note">Jawabannya langsung sampai ke aku. Kalau mau tanya-tanya, WA aku saja ya :)</p>
         </form>
@@ -760,6 +784,10 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
   <button class="close" id="sheetClose" data-t="close">Tutup</button>
 </div>
 
+<aside class="remind" id="remind" aria-label="Pengingat RSVP">
+  <p><b>Mohon isi RSVP, ya</b>Paling lambat 2 Januari 2027</p>
+  <a href="#rsvp">Isi sekarang</a>
+</aside>
 <script>
 (function(){
   var FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeY0ex1OoQ68j8zzNdZWIgJXQyW6VCikiiNrnY8g_ve09bx6g/formResponse";
@@ -843,7 +871,7 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
       giftTitle:"Nggak usah repot <i>bawa kado buatku</i>",
       giftLead:"Kalian datang saja aku sudah bahagia. Kalau tetap ingin bawa sesuatu, kita tukar kado saja. Bawa satu kado yang sudah dibungkus, nanti pulangnya bawa kado dari tamu lain.",
       giftNote:"Kadonya cukup dititipkan waktu datang.",
-      rsvpEyebrow:"Paling lambat 2 Januari 2027",
+      rsvpEyebrow:"Konfirmasi kehadiran",
       rsvpTitle:"Jadi, bisa <i>datang?</i>",
       fName:"Nama",
       phName:"Nama lengkap",
@@ -1056,6 +1084,7 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
   }
   function done(name,coming){
     lastDone={name:name,coming:coming,guests:guests};
+    sent=true; remind(); try{ localStorage.setItem(SENT_KEY,"1"); }catch(e){}
     $("rsvpForm").style.display="none";
     var th=$("thanks"); th.classList.add("show");
     renderThanks(name,coming);
@@ -1067,6 +1096,18 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
     th.scrollIntoView({behavior:"smooth",block:"center"});
   }
   $("againBtn").onclick=function(){ lastDone=null; $("thanks").classList.remove("show"); $("rsvpForm").style.display=""; $("toRsvp").style.display=""; var b=$("submitBtn"); b.disabled=false; b.textContent=t("send"); };
+
+  /* ---------- Pengingat RSVP ---------- */
+  var DUE=new Date("2027-01-02T23:59:59+07:00"), SENT_KEY="rsvp70:"+guestName, sent=false, opened=false, atRsvp=false;
+  try{ sent=!!localStorage.getItem(SENT_KEY); }catch(e){}
+  var left=Math.floor((DUE-new Date())/864e5);
+  $("dueLeft").textContent = DUE<new Date() ? "Batasnya sudah lewat, tapi mohon tetap diisi, ya" : left===0 ? "Hari ini hari terakhir" : "Tinggal "+left+" hari lagi";
+  function remind(){
+    var on=opened&&!sent&&!atRsvp;
+    $("remind").classList.toggle("show",on); document.body.classList.toggle("reminding",on);
+  }
+  new IntersectionObserver(function(es){ atRsvp=es[0].isIntersecting; remind(); },{rootMargin:"0px 0px -30% 0px"}).observe($("rsvp"));
+  $("openBtn").addEventListener("click",function(){ setTimeout(function(){ opened=true; remind(); },2500); });
 
   /* ---------- Wall of notes ---------- */
   var WISH_FORM = "https://docs.google.com/forms/d/e/1FAIpQLSctUv3SQgXhecfswpMyk6ijladHssKla_U8U-mmQMVKEgt21w/formResponse";
