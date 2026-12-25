@@ -189,9 +189,6 @@ section{position:relative;padding:96px 28px;overflow:hidden}
 .count b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(38px,11vw,52px);line-height:1;color:var(--ivory);font-variant-numeric:lining-nums tabular-nums}
 .count span{display:block;margin-top:8px;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--latte)}
 .dress{margin-top:48px}
-.swatches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:380px;margin:24px auto 0;padding:0;list-style:none}
-.swatches li{font-family:var(--serif);font-size:15px;line-height:1.2;color:var(--ivory)}
-.swatches i{display:block;height:96px;margin-bottom:10px;border-radius:999px 999px 6px 6px}
 .dress p{margin-top:16px;font-size:14px;color:rgba(234,217,189,.75)}
 
 /* RSVP */
@@ -389,7 +386,6 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
 .gal figure .im{box-shadow:0 0 0 1px rgba(110,29,43,.12),0 24px 44px -28px rgba(63,15,25,.7)!important}
 .cocoa{background:linear-gradient(180deg,var(--cocoa) 0%,#2c1c13 55%,var(--wine-deep) 100%)!important}
 .dress .lead{font-style:italic}
-.swatches i{box-shadow:0 0 0 1px rgba(236,210,155,.45)!important}
 .closing{background:radial-gradient(90% 55% at 50% 0%,#5e1827 0%,var(--wine-deep) 45%,var(--espresso) 100%)!important}
 .closing .mini{box-shadow:0 0 0 1px rgba(216,183,122,.6),0 0 0 8px var(--wine-deep),0 0 0 9px rgba(216,183,122,.3)!important}
 #cover{background:radial-gradient(100% 70% at 50% 0%,#4e1520 0%,var(--espresso) 70%)!important}
@@ -452,7 +448,14 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
 .dress .eyebrow{color:var(--gold-hi)!important;font-size:13px}
 .dress .lead{font-size:30px}
 .dress p{font-size:17px;line-height:1.6;color:var(--ivory)}
-.cd-block{margin-top:56px;padding-top:44px;border-top:1px solid rgba(216,183,122,.25)}
+.cd-block{margin:0}
+.look{display:block;width:100%;max-width:360px;height:auto;margin:24px auto 0;border-radius:14px}
+.shades{margin-top:16px;font-size:14px;letter-spacing:.02em;color:var(--ivory)}
+.mine{background:#f2eadd}
+.mine .eyebrow{color:var(--wine);font-size:13px}
+.mine .lead{margin-top:8px;font-family:var(--serif);font-style:italic;font-size:30px;line-height:1.2;color:var(--wine)}
+.mine .look{margin-top:12px}
+.mine p{margin-top:16px;font-size:17px;line-height:1.6;color:var(--wine)}
 </style>
 </head>
 <body class="locked">
@@ -636,17 +639,34 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       </div>
     </section>
 
-    <!-- COUNTDOWN + DRESS -->
+    <!-- GUEST DRESS CODE -->
     <section class="cocoa center grain">
       <div class="wrap">
         <div class="dress rv">
-          <div class="eyebrow" style="color:var(--latte)" data-t="dressEyebrow">Warna baju</div>
+          <div class="eyebrow" style="color:var(--latte)" data-t="dressEyebrow">Baju tamu</div>
           <div class="lead" style="color:var(--ivory);margin-top:8px" data-t="dressName">Putih yang hangat</div>
-          <ul class="swatches">
-            <li><i style="background:#f3eee2"></i>Broken white</li><li><i style="background:#ebe3d0"></i>Off-white</li><li><i style="background:#eedfbb"></i>Gading</li><li><i style="background:#dfcaa6"></i>Krem muda</li>
-          </ul>
-          <p data-t="dressP">Pilih yang sudah ada di lemari, nggak harus sama persis. Putih terang disimpan dulu, dan merah marun biar aku saja :)</p>
+          <img class="look" src="assets/dress-tamu.jpg" width="864" height="1110" loading="lazy" alt="Ilustrasi perempuan berkebaya gading dan laki-laki berkemeja broken white">
+          <div class="shades" data-t="dressShades">Broken white · Off-white · Gading · Krem muda</div>
+          <p data-t="dressP">Pilih yang sudah ada di lemari, nggak harus sama persis.</p>
         </div>
+      </div>
+    </section>
+
+    <!-- WIEKE IN MAROON -->
+    <section class="mine center">
+      <div class="wrap">
+        <div class="rv">
+          <div class="eyebrow" data-t="myEyebrow">Kalau aku?</div>
+          <div class="lead" data-t="myName">Aku akan pakai maroon</div>
+          <img class="look" src="assets/dress-wieke.jpg" width="864" height="1078" loading="lazy" alt="Ilustrasi perempuan berkebaya dan rok panjang merah marun">
+          <p data-t="myP">Jadi merah marunnya buat aku saja, ya :)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="cocoa center grain">
+      <div class="wrap">
         <div class="cd-block">
         <div class="eyebrow rv" style="color:var(--gold-hi)" data-t="cdEyebrow">Menghitung hari</div>
         <h2 class="h2 rv d1" style="color:var(--ivory)" data-t="cdTitle">Sebentar <i>lagi</i></h2>
@@ -871,9 +891,13 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       hours:"Jam",
       mins:"Menit",
       secs:"Detik",
-      dressEyebrow:"Warna baju",
+      dressEyebrow:"Baju tamu",
       dressName:"Putih yang hangat",
-      dressP:"Pilih yang sudah ada di lemari, nggak harus sama persis. Putih terang disimpan dulu, dan merah marun biar aku saja :)",
+      dressP:"Pilih yang sudah ada di lemari, nggak harus sama persis.",
+      dressShades:"Broken white · Off-white · Gading · Krem muda",
+      myEyebrow:"Kalau aku?",
+      myName:"Aku akan pakai maroon",
+      myP:"Jadi merah marunnya buat aku saja, ya :)",
       giftEyebrow:"Soal kado",
       giftTitle:"Nggak usah repot <i>bawa kado</i>",
       giftLead:"Kalian datang saja aku sudah bahagia :)",
