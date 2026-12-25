@@ -1084,7 +1084,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
   }
   function done(name,coming){
     lastDone={name:name,coming:coming,guests:guests};
-    sent=true; remind(); try{ localStorage.setItem(SENT_KEY,"1"); }catch(e){}
+    sent=true; remind();
     $("rsvpForm").style.display="none";
     var th=$("thanks"); th.classList.add("show");
     renderThanks(name,coming);
@@ -1098,8 +1098,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
   $("againBtn").onclick=function(){ lastDone=null; $("thanks").classList.remove("show"); $("rsvpForm").style.display=""; $("toRsvp").style.display=""; var b=$("submitBtn"); b.disabled=false; b.textContent=t("send"); };
 
   /* ---------- Pengingat RSVP ---------- */
-  var DUE=new Date("2027-01-02T23:59:59+07:00"), SENT_KEY="rsvp70:"+guestName, sent=false, opened=false, atRsvp=false;
-  try{ sent=!!localStorage.getItem(SENT_KEY); }catch(e){}
+  var DUE=new Date("2027-01-02T23:59:59+07:00"), sent=false, opened=false, atRsvp=false;
   var left=Math.floor((DUE-new Date())/864e5);
   $("dueLeft").textContent = DUE<new Date() ? "Batasnya sudah lewat, tapi mohon tetap diisi, ya" : left===0 ? "Hari ini hari terakhir" : "Tinggal "+left+" hari lagi";
   function remind(){
