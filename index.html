@@ -447,6 +447,12 @@ footer p{margin-top:16px;font-size:11px;letter-spacing:.3em;text-transform:upper
 body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
 @media (min-width:1024px){.remind{left:auto;right:90px;width:390px}body.reminding .music{bottom:calc(24px + env(safe-area-inset-bottom))}.remind{bottom:16px}}
 @media (max-height:780px){#cover .cover-inner{padding-top:8px;padding-bottom:8px}#cover .cover-photo{width:96px;height:124px;margin-bottom:12px}#cover .cover-name{font-size:38px;margin:8px 0 2px}#cover .cover-line{font-size:17px;margin-bottom:12px}#cover .cover-due{margin-top:12px;font-size:16px}}
+.dress{margin-top:0}
+.dress .eyebrow{color:var(--gold-hi)!important;font-size:13px}
+.dress .lead{font-size:30px}
+.swatches i{width:44px;height:44px}
+.dress p{font-size:17px;line-height:1.6;color:var(--ivory)}
+.cd-block{margin-top:56px;padding-top:44px;border-top:1px solid rgba(216,183,122,.25)}
 </style>
 </head>
 <body class="locked">
@@ -467,7 +473,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       <div class="eyebrow" data-t="dear">Kepada</div>
       <div class="dear-name" id="dearName" data-t="dearDefault">keluarga &amp; sahabat tersayang</div>
     </div>
-    <p class="cover-line" data-t="coverLine">Aku mau genap tujuh puluh tahun, dan pengin sekali merayakannya bareng kalian.</p>
+    <p class="cover-line" data-t="coverLine">Aku mau genap tujuh puluh tahun, dan ingin sekali merayakannya bersama kalian.</p>
     <button class="btn btn-gold" id="openBtn">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>
       <span data-t="open">Buka undangan</span>
@@ -522,7 +528,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
           <div class="wax" aria-hidden="true">W</div>
           <div class="salut" id="salut" data-t="salut">Keluarga dan sahabatku tersayang,</div>
           <p data-t="l1">Nggak terasa, umurku sudah tujuh puluh. Entah ke mana larinya waktu, tapi aku tahu betul siapa saja yang membuat tahun-tahunku penuh tawa dan kasih sayang. Ya kalian ini.</p>
-          <p data-t="l2">Kali ini keinginanku sederhana saja. Kumpul di satu ruangan dengan orang-orang yang kusayang, makan enak, angkat gelas, dan ketawa sama-sama.</p>
+          <p data-t="l2">Kali ini keinginanku sederhana saja. Kumpul di satu ruangan dengan orang-orang yang kusayang, makan enak, ngobrol, dan ketawa sama-sama.</p>
           <p class="ask" data-t="l3">Aku akan senang sekali kalau kalian bisa datang. Mau, ya?</p>
           <div class="sign"><small data-t="withLove">Peluk sayang</small><b>Wieke</b></div>
         </div>
@@ -569,7 +575,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
           <div class="no">VI</div>
           <h3 data-t="ch6">Masih terus merayakan</h3>
           <p data-t="ch6p">Makan enak, minuman kesukaan, sesekali dapat mawar, dan lilinnya tambah satu setiap tahun. Tahun ini, aku mau kalian ikut merayakan :)</p>
-          <div class="col cel"><figure class="pol a" style="--ar:3/4"><div class="im"><img src="assets/g3.jpg" alt="Wieke saat makan malam" style="object-position:50% 40%"></div><figcaption data-t="k10">Cantik-cantik buat makan malam</figcaption></figure><figure class="pol b" style="--ar:3/4"><div class="im"><img src="assets/g2.jpg" alt="Wieke meniup lilin ulang tahun" style="object-position:50% 45%"></div><figcaption data-t="k11">Tiup lilin dulu</figcaption></figure><figure class="pol c" style="--ar:3/4"><div class="im"><img src="assets/cheers-original.jpg" alt="Wieke bersulang" style="object-position:50% 25%"></div><figcaption data-t="k12">Bersulang :)</figcaption></figure></div>
+          <div class="col cel"><figure class="pol a" style="--ar:3/4"><div class="im"><img src="assets/g3.jpg" alt="Wieke saat makan malam" style="object-position:50% 40%"></div><figcaption data-t="k10">Makan malam</figcaption></figure><figure class="pol b" style="--ar:3/4"><div class="im"><img src="assets/g2.jpg" alt="Wieke meniup lilin ulang tahun" style="object-position:50% 45%"></div><figcaption data-t="k11">Tiup lilin dulu</figcaption></figure><figure class="pol c" style="--ar:3/4"><div class="im"><img src="assets/cheers-original.jpg" alt="Wieke bersulang" style="object-position:50% 25%"></div><figcaption data-t="k12">Bersulang :)</figcaption></figure></div>
           <div class="col"><figure class="pol solo r-2" style="--ar:4/5"><div class="im"><img src="assets/s6-roses.jpg" alt="Wieke dengan buket mawar merah" style="object-position:50% 40%"></div><figcaption data-t="k16">Aku dan mawarku :)</figcaption></figure></div>
         </div>
       </div>
@@ -594,7 +600,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
         <div class="info">
           <div class="info-item rv">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></div>
-            <div><h3>11.30 – 15.00 WIB</h3><p data-t="timeP">Makan siang, kue ulang tahun, dan beberapa kejutan kecil.</p></div>
+            <div><h3>11.30 – 15.00 WIB</h3><p data-t="timeP">Makan siang dan tiup lilin kue ulang tahun.</p></div>
           </div>
           <div class="info-item rv">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
@@ -633,6 +639,15 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
     <!-- COUNTDOWN + DRESS -->
     <section class="cocoa center grain">
       <div class="wrap">
+        <div class="dress rv">
+          <div class="eyebrow" style="color:var(--latte)" data-t="dressEyebrow">Warna baju</div>
+          <div class="lead" style="color:var(--ivory);margin-top:8px" data-t="dressName">Nuansa merah anggur</div>
+          <div class="swatches" aria-hidden="true">
+            <i style="background:#7b1e2e"></i><i style="background:#5c1622"></i><i style="background:#8a2a3c"></i><i style="background:#5a2a45"></i>
+          </div>
+          <p data-t="dressP">Merah marun, burgundi, atau ungu plum, pilih saja yang paling disuka. Putihnya buat aku, ya.</p>
+        </div>
+        <div class="cd-block">
         <div class="eyebrow rv" style="color:var(--gold-hi)" data-t="cdEyebrow">Menghitung hari</div>
         <h2 class="h2 rv d1" style="color:var(--ivory)" data-t="cdTitle">Sebentar <i>lagi</i></h2>
         <div class="count rv d2" id="count" aria-live="off">
@@ -641,13 +656,6 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
           <div><b id="cd-m">00</b><span data-t="mins">Menit</span></div>
           <div><b id="cd-s">00</b><span data-t="secs">Detik</span></div>
         </div>
-        <div class="dress rv">
-          <div class="eyebrow" style="color:var(--latte)" data-t="dressEyebrow">Warna baju</div>
-          <div class="lead" style="color:var(--ivory);margin-top:8px" data-t="dressName">Nuansa merah anggur</div>
-          <div class="swatches" aria-hidden="true">
-            <i style="background:#7b1e2e"></i><i style="background:#5c1622"></i><i style="background:#8a2a3c"></i><i style="background:#5a2a45"></i>
-          </div>
-          <p data-t="dressP">Merah marun, burgundi, atau ungu plum, pilih saja yang paling disuka. Putihnya buat aku, ya.</p>
         </div>
       </div>
     </section>
@@ -657,9 +665,8 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       <div class="wrap">
         <svg class="box rv" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="10" y="26" width="44" height="30" rx="1"/><rect x="7" y="18" width="50" height="9" rx="1"/><path d="M32 18v38"/><path d="M32 18c-4-9-15-10-15-3s11 3 15 3Zm0 0c4-9 15-10 15-3s-11 3-15 3Z"/></svg>
         <div class="eyebrow rv" data-t="giftEyebrow">Soal kado</div>
-        <h2 class="h2 rv d1" data-t="giftTitle">Nggak usah repot <i>bawa kado buatku</i></h2>
-        <p class="lead rv d2" data-t="giftLead">Kalian datang saja aku sudah bahagia. Kalau tetap ingin bawa sesuatu, kita tukar kado saja. Bawa satu kado yang sudah dibungkus, nanti pulangnya bawa kado dari tamu lain.</p>
-        <p class="gnote rv" data-t="giftNote">Kadonya cukup dititipkan waktu datang.</p>
+        <h2 class="h2 rv d1" data-t="giftTitle">Nggak usah repot <i>bawa kado</i></h2>
+        <p class="lead rv d2" data-t="giftLead">Kalian datang saja aku sudah bahagia :)</p>
       </div>
     </section>
 
@@ -729,7 +736,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       <div class="wrap">
         <div class="eyebrow rv" data-t="wallEyebrow">Dari kalian, untukku</div>
         <h2 class="h2 rv d1" data-t="wallTitle">Ucapan untuk <i>Wieke</i></h2>
-        <p class="wall-sub rv" data-t="wallSub">Titip doa atau cerita di sini, ya. Aku bakal baca satu-satu :)</p>
+        <p class="wall-sub rv" data-t="wallSub">Titip doa atau cerita di sini, ya. Aku akan baca satu-satu :)</p>
         <div class="wall-list" id="wallList" aria-live="polite"></div>
         <p class="wall-empty" id="wallEmpty" data-t="wallEmpty">Belum ada ucapan. Jadi yang pertama, yuk :)</p>
         <form class="wall-form" id="wallForm" novalidate>
@@ -801,7 +808,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       coverEyebrow:"Salam sayang dari",
       dear:"Kepada",
       dearDefault:"keluarga &amp; sahabat tersayang",
-      coverLine:"Aku mau genap tujuh puluh tahun, dan pengin sekali merayakannya bareng kalian.",
+      coverLine:"Aku mau genap tujuh puluh tahun, dan ingin sekali merayakannya bersama kalian.",
       open:"Buka undangan",
       sideDate:"Sabtu · 9 Januari 2027",
       sideLine:"Datang ya, aku tunggu.",
@@ -811,7 +818,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       letterEyebrow:"Surat kecil dariku",
       salut:"Keluarga dan sahabatku tersayang,",
       l1:"Nggak terasa, umurku sudah tujuh puluh. Entah ke mana larinya waktu, tapi aku tahu betul siapa saja yang membuat tahun-tahunku penuh tawa dan kasih sayang. Ya kalian ini.",
-      l2:"Kali ini keinginanku sederhana saja. Kumpul di satu ruangan dengan orang-orang yang kusayang, makan enak, angkat gelas, dan ketawa sama-sama.",
+      l2:"Kali ini keinginanku sederhana saja. Kumpul di satu ruangan dengan orang-orang yang kusayang, makan enak, ngobrol, dan ketawa sama-sama.",
       l3:"Aku akan senang sekali kalau kalian bisa datang. Mau, ya?",
       withLove:"Peluk sayang",
       stEyebrow:"Ceritaku",
@@ -840,7 +847,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       k7:"Iya, ini aku",
       k8:"Di Venesia",
       k9:"Di pegunungan",
-      k10:"Cantik-cantik buat makan malam",
+      k10:"Makan malam",
       k11:"Tiup lilin dulu",
       k12:"Bersulang :)",
       k16:"Aku dan mawarku :)",
@@ -849,7 +856,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       sat:"Sabtu",
       jan:"Januari",
       tapCal:"Ketuk untuk simpan di kalender",
-      timeP:"Makan siang, kue ulang tahun, dan beberapa kejutan kecil.",
+      timeP:"Makan siang dan tiup lilin kue ulang tahun.",
       ontime:"<b>Datang tepat waktu, ya.</b> Acaranya mulai pukul 11.30 dan selesai pukul 15.00. Sayang kalau ada momen yang terlewat.",
       routeH:"Kalau naik mobil",
       r1:"Lewat <b>Tol JORR</b>, keluar di <b>Pondok Pinang</b>",
@@ -868,9 +875,8 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       dressName:"Nuansa merah anggur",
       dressP:"Merah marun, burgundi, atau ungu plum, pilih saja yang paling disuka. Putihnya buat aku, ya.",
       giftEyebrow:"Soal kado",
-      giftTitle:"Nggak usah repot <i>bawa kado buatku</i>",
-      giftLead:"Kalian datang saja aku sudah bahagia. Kalau tetap ingin bawa sesuatu, kita tukar kado saja. Bawa satu kado yang sudah dibungkus, nanti pulangnya bawa kado dari tamu lain.",
-      giftNote:"Kadonya cukup dititipkan waktu datang.",
+      giftTitle:"Nggak usah repot <i>bawa kado</i>",
+      giftLead:"Kalian datang saja aku sudah bahagia :)",
       rsvpEyebrow:"Konfirmasi kehadiran",
       rsvpTitle:"Jadi, bisa <i>datang?</i>",
       fName:"Nama",
@@ -907,7 +913,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
       lGuests:"Disiapkan untuk {g} orang",
       wallEyebrow:"Dari kalian, untukku",
       wallTitle:"Ucapan untuk <i>Wieke</i>",
-      wallSub:"Titip doa atau cerita di sini, ya. Aku bakal baca satu-satu :)",
+      wallSub:"Titip doa atau cerita di sini, ya. Aku akan baca satu-satu :)",
       wallEmpty:"Belum ada ucapan. Jadi yang pertama, yuk :)",
       wFormName:"Nama",
       wFormMsg:"Ucapan",
@@ -960,7 +966,7 @@ body.reminding .music{bottom:calc(92px + env(safe-area-inset-bottom))}
   }
 
   function gcal(){
-    var info = "Wieke genap tujuh puluh tahun.\nSabtu, 9 Januari 2027, pukul 11.30 sampai 15.00 WIB. Datang tepat waktu ya.\nWarna baju: nuansa merah anggur (marun, burgundi, plum)\nBawa satu kado terbungkus untuk tukar kado.";
+    var info = "Wieke genap tujuh puluh tahun.\nSabtu, 9 Januari 2027, pukul 11.30 sampai 15.00 WIB. Datang tepat waktu ya.\nWarna baju: nuansa merah anggur (marun, burgundi, plum)";
     return "https://calendar.google.com/calendar/render?action=TEMPLATE"
       + "&text=" + encodeURIComponent("Ulang Tahun ke-70 Wieke Schmitt")
       + "&dates=20270109T043000Z/20270109T080000Z"
